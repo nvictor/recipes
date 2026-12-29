@@ -1,17 +1,28 @@
-# smoked fish - poisson fumé
+smoked fish - poisson fumé
 
-main seasoning:  
-[piperaceae] black pepper  
-salt
+ingredients
 
-aromatics:  
-tea | coal  
-rice | flour
+main seasoning:
+- [piperaceae] black pepper
+- salt
 
-smoked fish:  
-fish  
-main seasoning
+aromatics:
+- tea | coal
+- rice | flour
 
-bake [use parchment / aluminum]:  
-150ºC / 300ºF / 6 to 8 hours
+smoked fish:
+- fish
+- main seasoning
 
+method
+
+season:
+- coat fish with main seasoning
+
+bake:
+- use parchment or aluminum foil
+- bake at 150°C | 300°F for 6–8 hr
+
+target result:
+- firm, dry fish
+- smoky aroma with black pepper

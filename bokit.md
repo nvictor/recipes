@@ -1,18 +1,28 @@
-# fried sandwich dough / bokit
+fried sandwich dough - bokit
 
-100% — 240 g — 2 cup flour  
-2.9% — 7 g — 2¼ tsp — 1 packet dry yeast  
-1.2% — 2.8 g — ½ tsp salt
+ingredients
 
-50% — 120 ml water  
-6% — 14.125 g — ⅛ stick — 1 tbsp softened butter
+dough:
+- flour - 2 cups, 240 g, 100%
+- dry yeast - 1 packet, 2¼ tsp, 7 g, 2.9%
+- salt - ½ tsp, 2.8 g, 1.2%
+- water - 120 ml, 50%
+- softened butter - 1 tbsp, ⅛ stick, 14.125 g, 6%
 
-oil for frying
+frying:
+- oil
 
-tips:  
-form 8 dough balls  
-rest dough for about 30 mins  
-place flattened dough balls on cut parchment paper  
-leave parchment paper while frying on that side  
-remove parchment paper and turn to fry on other side
+method
 
+shape:
+- form 8 dough balls
+- rest dough for about 30 min
+- flatten the balls and place them on cut parchment paper
+
+fry:
+- leave the parchment paper in place while frying the first side
+- remove parchment paper and turn to fry on other side
+
+target result:
+- puffed fried bread
+- golden outside with a soft center

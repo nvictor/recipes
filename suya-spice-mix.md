@@ -1,24 +1,36 @@
-# suya spice mix / west african khebab spice mix
+suya spice mix - west african khebab spice mix
 
-peanut powder mix:  
-¾ cup peanut powder  
-1 tbsp onion  powder  
-1 tbsp garlic powder  
-1 tbsp ginger powder
+ingredients
 
-ground spices mix:  
-4x calabash nutmeg  
-4x negro pepper / grains of selim / uda  
-2 tsp paprika  
-2 tsp cayenne  
-1 tsp anise
+peanut powder mix:
+- peanut powder - ¾ cup
+- [allium] onion powder - 1 tbsp
+- [allium] garlic powder - 1 tbsp
+- [zingiberaceae] ginger powder - 1 tbsp
 
-suya:  
-peanut powder mix  
-ground spices mix  
-peppers mix
+ground spices mix:
+- calabash nutmeg - 4
+- negro pepper (grains of selim, uda) - 4
+- [capsicum] paprika - 2 tsp
+- [capsicum] cayenne - 2 tsp
+- anise - 1 tsp
 
-seasoning:  
-meat seasoning  
-salt
+suya:
+- peanut powder mix
+- ground spices mix
+- peppers mix
 
+seasoning:
+- meat seasoning
+- salt
+
+method
+
+spices:
+- grind the spices
+- combine the ground spices, peanut powder mix and peppers mix
+- season with meat seasoning and salt
+
+target result:
+- nutty, aromatic powder
+- cayenne heat with ginger and anise

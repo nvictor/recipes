@@ -1,9 +1,18 @@
-# seafood boil + coconut ramen
+seafood boil + coconut ramen
 
-needs:  
-seafood boil  
-coconut ramen sauce  
-ramen box
+ingredients
 
-** cook ramen as indicated on box and combine **
+ramen:
+- seafood boil
+- coconut ramen sauce
+- boxed ramen
 
+method
+
+assemble:
+- cook ramen according to the box directions
+- combine with seafood boil and coconut ramen sauce
+
+target result:
+- noodles coated in coconut sauce
+- savory seafood flavor

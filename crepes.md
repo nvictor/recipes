@@ -1,23 +1,30 @@
-# crepes
+crepes
 
-flour mixture:  
-1 cup flour  
-1 tbsp sugar  
-¼ tsp salt
+ingredients
 
-** mix **
+flour mixture:
+- flour - 1 cup
+- sugar - 1 tbsp
+- salt - ¼ tsp
 
-milk mixture:  
-1¼ milk  
-2 eggs  
-1 tsp vanilla extract  
-2 tbsp of melted butter
+milk mixture:
+- milk - 1¼, unit unspecified
+- eggs - 2
+- vanilla extract - 1 tsp
+- melted butter - 2 tbsp
 
-** gradually mix 2 mixtures until well combined **
+method
 
-** rest for 10 to 15 min **
+batter:
+- mix the flour, sugar and salt
+- combine the 2 mixtures gradually until well mixed
+- rest for 10–15 min
 
-** scoop ⅓ of a cup **
+pan:
+- scoop ⅓ cup of batter into a greased pan
+- cook for 2 min on one side
+- flip and cook for 30 sec
 
-** cook on greased pan for 2 min on one side, flip, 30 sec on the other side **
-
+target result:
+- thin, flexible crepes
+- light browning and vanilla aroma

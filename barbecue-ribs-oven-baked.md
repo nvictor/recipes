@@ -1,28 +1,38 @@
-# oven baked barbecue ribs
+oven baked barbecue ribs
 
-proteins:  
-ribs (saint louis | baby back)
+ingredients
 
-[meat side up] first bake:  
-liquid smoke  
-bbq rub  
-ribs
+proteins:
+- ribs (saint louis | baby back)
 
-[meat side down] bake in foil:  
-butter  
-baked ribs  
-root beer
+meat side up first bake:
+- liquid smoke
+- bbq rub
+- ribs
 
-[meat side up] broil:  
-baked ribs  
-bbq sauce (fox bros spicy, brasswell’s bbq sauce)
+meat side down bake in foil:
+- butter
+- baked ribs
+- root beer
 
-first bake:  
-135 °C / 275 °F / 2hrs
+meat side up broil:
+- baked ribs
+- bbq sauce (fox bros spicy, brasswell’s bbq sauce)
 
-bake in foil:  
-175 °C / 350 °F / 1hr
+method
 
-broil:  
-5 to 10 mins
+first bake:
+- season ribs with liquid smoke and bbq rub
+- bake meat side up at 135°C | 275°F for 2 hr
 
+foil bake:
+- wrap ribs with butter and root beer in foil
+- bake meat side down at 175°C | 350°F for 1 hr
+
+broil:
+- coat with bbq sauce
+- broil meat side up for 5–10 min
+
+target result:
+- tender, smoky ribs
+- sticky browned glaze

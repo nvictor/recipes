@@ -1,45 +1,51 @@
-# coffee flan
+coffee flan
 
-coffee caramel sauce:  
-1 tsp | instant coffee  
-¼ cup | water  
-½ cup | granulated sugar
+ingredients
 
-**cook in sauce pan for 5m**
+coffee caramel sauce:
+- instant coffee - 1 tsp
+- water - ¼ cup
+- granulated sugar - ½ cup
 
-**look for a golden brown, not dark brown**
+coffee:
+- instant coffee - 2 tsp
+- hot water - 1 tsp
 
-**pour coffee caramel sauce into ramekins**
+custard:
+- eggs - 2
+- egg yolk - 1
+- granulated sugar - 2 tbsp
+- sweetened condensed milk - 14 oz, 1 can
+- evaporated milk - 12 oz, 1 can
+- vanilla extract - 1 tsp
 
-coffee:  
-2 tsp | instant coffee  
-1 tsp | hot water
+flan:
+- coffee
+- custard
 
-**mix**
+method
 
-custard:  
-2 | eggs  
-1 | egg yolks  
-2 tbsp | granulated sugar
+coffee caramel sauce:
+- cook the sauce ingredients in a saucepan for 5 min
+- target: golden brown, not dark brown
 
-**beat**
+ramekins:
+- pour coffee caramel sauce into ramekins
 
-1 can | 14 oz | sweetened condensed milk  
-1 can | 12 oz | evaporated milk  
-1 tsp | vanilla extract
+custard:
+- dissolve the coffee in hot water
+- beat the eggs, yolk and sugar
+- mix in both milks and vanilla
 
-flan:  
-coffee  
-custard
+flan:
+- mix the coffee with the custard and pour into the ramekins
+- cover ramekins with aluminum foil
+- place in a water bath halfway up the sides
 
-**mix well and pour flan in ramekins**
+bake:
+- bake at 180°C | 350°F for 50–60 min
+- target: set edges and a jiggly center
 
-**cover ramekins with aluminum foil**
-
-**place in baking bath with water half way up outside ramekins**
-
-bake:  
-180°C | 350°F | 50 - 60 mins
-
-**done when set on side and jiggly in the middle**
-
+target result:
+- silky coffee custard
+- golden coffee caramel sauce

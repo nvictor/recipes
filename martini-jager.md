@@ -1,6 +1,17 @@
-# cocktail – jager martini
+cocktail - jager martini
 
-jagermeister  
-vermouth  
-bitters
+ingredients
 
+cocktail:
+- jagermeister
+- vermouth
+- bitters
+
+method
+
+mix:
+- combine jagermeister, vermouth and bitters
+
+target result:
+- dark herbal cocktail
+- bittersweet finish

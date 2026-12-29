@@ -1,20 +1,29 @@
-# pastel - fried pastry - empañada
+pastel - fried pastry - empanada
 
-dough:  
-4  containers | cup | 500 g flour  
-2 sticks | 226 g unsalted butter  
-1 cup | 236 ml or g water  
-1 tsp | 5.6 g salt
+ingredients
 
-**mix**
+dough:
+- flour - 4 containers, cup measure unspecified, 500 g
+- unsalted butter - 2 sticks, 226 g
+- water - 1 cup, 236 ml or g
+- salt - 1 tsp, 5.6 g
 
-**wrap in plastic**
+filling:
+- filling of choice
 
-**rest**
+possible egg wash:
+- egg - 1, undecided
 
-**add filling of choice**
+method
 
-**egg wash with 1 egg**??
+dough:
+- mix dough ingredients
+- wrap in plastic and rest
 
-**deep fry**
+fry:
+- add filling of choice
+- deep-fry
 
+target result:
+- crisp golden pastry
+- buttery shell enclosing the filling

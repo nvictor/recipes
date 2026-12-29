@@ -1,33 +1,47 @@
-# chicken noodle soup
+chicken noodle soup
 
-proteins:  
-chicken
+ingredients
 
-main seasoning:  
-seasoning cube  
-[piperaceae] black pepper  
-salt
+proteins:
+- chicken
 
-broth:  
-[allium] diced onions  
-[allium] garlic paste  
-chicken  
-water  
-main seasoning
+main seasoning:
+- seasoning cube
+- [piperaceae] black pepper
+- salt
 
-veggies:  
-[apiaceae] carrots  
-celery
+broth:
+- [allium] diced onions
+- [allium] garlic paste
+- chicken
+- water
+- main seasoning
 
-aromatics:  
-bay leaves
+veggies:
+- [apiaceae] carrots
+- [apiaceae] celery
 
-soup:  
-broth  
-veggies  
-aromatics  
-noodles
+aromatics:
+- bay leaves
 
-tips:  
-could use a roux (equal flour and butter) to thicken soup
+soup:
+- broth
+- veggies
+- aromatics
+- noodles
 
+optional roux:
+- flour and butter - equal parts
+
+method
+
+broth:
+- make the broth with chicken, onions, garlic, water and main seasoning
+
+soup:
+- cook the vegetables and noodles in the broth with bay leaves
+- thicken with the roux if desired
+
+target result:
+- tender noodles and vegetables
+- savory chicken broth scented with bay

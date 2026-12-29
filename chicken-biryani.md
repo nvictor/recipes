@@ -1,38 +1,52 @@
-# chicken biryani
+chicken biryani
 
-proteins:  
-chicken
+ingredients
 
-main seasoning:  
-[apiaceae] cumin  
-[apiaceae] coriander  
-[capsicum] chili powder  
-[capsicum] paprika  
-[piperaceae] black pepper  
-[zingiberaceae] turmeric  
-seasoning cube  
-salt
+proteins:
+- chicken
 
-aromatics:  
-[myrtaceae] cloves  
-[lauraceae] cinnamon stick  
-[lauraceae] bay leaves  
-[zingiberaceae] cardamom
+main seasoning:
+- [apiaceae] cumin
+- [apiaceae] coriander
+- [capsicum] chili powder
+- [capsicum] paprika
+- [piperaceae] black pepper
+- [zingiberaceae] turmeric
+- seasoning cube
+- salt
 
-meat broth:  
-[allium] diced onions  
-[allium] garlic paste  
-[zingiberaceae] ginger paste  
-chicken  
-main seasoning
+aromatics:
+- [myrtaceae] cloves
+- [lauraceae] cinnamon stick
+- [lauraceae] bay leaves
+- [zingiberaceae] cardamom
 
-biryani:  
-broth  
-rice  
-main seasoning  
-aromatics
+meat broth:
+- [allium] diced onions
+- [allium] garlic paste
+- [zingiberaceae] ginger paste
+- chicken
+- main seasoning
 
-garnish:  
-saffron infused oil  
-[apiaceae] fresh cilantro
+biryani:
+- broth
+- rice
+- main seasoning
+- aromatics
 
+garnish:
+- saffron infused oil
+- [apiaceae] fresh cilantro
+
+method
+
+meat broth:
+- prepare the broth with chicken, onions, garlic, ginger and main seasoning
+
+biryani:
+- cook the rice with the meat broth, main seasoning and aromatics
+- serve with chicken, saffron-infused oil and fresh cilantro
+
+target result:
+- fragrant spiced rice
+- tender chicken with saffron and cilantro notes

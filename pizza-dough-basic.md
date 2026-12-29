@@ -1,11 +1,18 @@
-# pizza dough - basic
+pizza dough - basic
 
-100% — 240 g — 2 cup flour  
-3% — 7 g — 1¼ tsp salt  
-1% — 2.333 g — ⅓ packet dry yeast
+ingredients
 
-62.5% — 150 ml — ⅗ cup lukewarm water
+dough:
+- flour - 2 cups, 240 g, 100%
+- salt - 1¼ tsp, 7 g, 3%
+- dry yeast - ⅓ packet, 2.333 g, 1%
+- lukewarm water - ⅗ cup, 150 ml, 62.5%
 
-bake:  
-210°C / 410°F / 10 - 15 mins
+method
 
+bake:
+- bake at 210°C | 410°F for 10–15 min
+
+target result:
+- lightly browned crust
+- chewy interior

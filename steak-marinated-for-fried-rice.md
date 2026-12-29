@@ -1,16 +1,24 @@
-# marinated steak (for fried rice)
+marinated steak (for fried rice)
 
-needs:  
-steak (flank, thin cut)
+ingredients
 
-** slice into thin strips **
+protein:
+- steak (flank, thin cut)
 
-olive oil | sesame oil  
-minced garlic  
-soy sauce  
-oyster sauce   
-rice wine   
-corn starch 
+marinade:
+- olive oil | sesame oil
+- [allium] minced garlic
+- soy sauce
+- oyster sauce
+- rice wine
+- corn starch
 
-** mix and marinate for at least 15 min **
+method
 
+marinate:
+- slice steak into thin strips
+- mix with marinade ingredients and marinate for at least 15 min
+
+target result:
+- thin strips with an even coating
+- garlic and savory soy aroma

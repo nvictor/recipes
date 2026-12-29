@@ -1,17 +1,27 @@
-# marinade: yassa
+marinade: yassa
 
-[sweet]:  
-[allium] sliced onions
+ingredients
 
-[sour]:  
-[citrus] lemon juice
+sweet:
+- [allium] sliced onions
 
-[spicy]:  
-[citrus, vinegar, sinapis alba] mustard
+sour:
+- [citrus] lemon juice
 
-\[salty]:  
-salt
+spicy:
+- [citrus, vinegar, sinapis alba] mustard
 
-\[binding]:  
-oil
+salty:
+- salt
 
+binding:
+- oil
+
+method
+
+marinade:
+- coat the onion slices with lemon juice, mustard, salt and oil
+
+target result:
+- distinct slices of onion
+- sharp lemon and mustard flavor

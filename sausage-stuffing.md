@@ -1,45 +1,56 @@
-# sausage stuffing
+sausage stuffing
 
-proteins:  
-ground sausage
+ingredients
 
-main seasoning:  
-[piperaceae] black pepper  
-salt
+proteins:
+- ground sausage
 
-fresh seasoning:  
-[apiaceae] parsley  
-[lamiaceae] sage
+main seasoning:
+- [piperaceae] black pepper
+- salt
 
-dried bread:  
-cubed sourdough bread
+fresh seasoning:
+- [apiaceae] parsley
+- [lamiaceae] sage
 
-drying:  
-120ºC / 250ºF / 45 min
+dried bread:
+- cubed sourdough bread
 
-cooked sausage:  
-oil  
-unsalted butter  
-sausage  
-[allium] diced onions  
-[apiaceae] diced celery
+cooked sausage:
+- oil
+- unsalted butter
+- sausage
+- [allium] diced onions
+- [apiaceae] diced celery
 
-seasoned broth:  
-broth  
-3 eggs  
-main seasoning  
-fresh seasoning
+seasoned broth:
+- broth
+- eggs - 3
+- main seasoning
+- fresh seasoning
 
-stuffing:  
-cooked sausage  
-dried bread  
-seasoned broth
+stuffing:
+- cooked sausage
+- dried bread
+- seasoned broth
 
-**butter baking dish**
+method
 
-bake covered:  
-180ºC / 350ºF / 40 min
+dried bread:
+- dry the bread cubes at 120°C | 250°F for 45 min
 
-bake uncovered:  
-180ºC / 350ºF / 15 min
+sausage:
+- cook the sausage with oil, butter, onions and celery
 
+assemble:
+- mix broth with eggs, main seasoning and fresh herbs
+- butter the baking dish
+- combine cooked sausage, dried bread and seasoned broth in the dish
+
+bake:
+- bake covered at 180°C | 350°F for 40 min
+- uncover and bake at 180°C | 350°F for 15 min
+
+target result:
+- moist sourdough stuffing with a browned top
+- sausage, parsley and sage throughout

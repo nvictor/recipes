@@ -1,17 +1,29 @@
-# cola syrup recipe
+cola syrup recipe
 
-400 g sugar  
-300 ml water  
-zest of 1 lemon  
-zest of 1 orange  
-zest of 1 lime  
-¼ tsp freshly ground nutmeg  
-1 stick or ½ tsp of cassia or cinnamon, freshly ground  
-2 tbsp coriander seeds, crushed  
-¼ tsp dried rosemary, or a small twig of fresh  
-⅛ tsp ground clove  
-7.5 g citric acid
+ingredients
 
-tips:  
-makes about 500 ml 
+syrup:
+- sugar - 400 g
+- water - 300 ml
+- citric acid - 7.5 g
 
+citrus:
+- lemon zest - 1 lemon
+- orange zest - 1 orange
+- lime zest - 1 lime
+
+aromatics:
+- freshly ground nutmeg - ¼ tsp
+- cassia | cinnamon - 1 stick or ½ tsp freshly ground
+- crushed coriander seeds - 2 tbsp
+- dried rosemary - ¼ tsp, or a small fresh twig
+- ground clove - ⅛ tsp
+
+method
+
+syrup:
+- combine the syrup ingredients with the zest and aromatics for about 500 ml
+
+target result:
+- sweet citrus syrup
+- warm cinnamon and clove aroma

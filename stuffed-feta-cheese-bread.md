@@ -1,31 +1,39 @@
-# stuffed feta cheese bread
+stuffed feta cheese bread
 
-100% — 360 g — 3 cup flour  
-3.3% — 12 g — 1 tbsp sugar  
-1.9% — 7 g — ¼ oz — 1 packet dry yeast  
-1.6% — 5.6 g — 1 tsp salt
+ingredients
 
-33.3% — 118.8 ml lukewarm milk  
-5% — 30 g ~ 1 small egg  
-3.8% — 13.63 ml — 1 tbsp of oil
+dough:
+- flour - 3 cups, 360 g, 100%
+- sugar - 1 tbsp, 12 g, 3.3%
+- dry yeast - 1 packet, ¼ oz, 7 g, 1.9%
+- salt - 1 tsp, 5.6 g, 1.6%
+- lukewarm milk - 118.8 ml, 33.3%
+- small egg - 1, ~ 30 g, 5%
+- oil - 1 tbsp, 13.63 ml, 3.8%
 
-stuffing:  
-feta cheese  
-grated cheese
+stuffing:
+- feta cheese
+- grated cheese
 
-wash:  
-1 egg yolk
+wash:
+- egg yolk - 1
 
-garnish:  
-parley
+garnish:
+- [apiaceae] parsley
 
-bake:  
-180ºC / 350ºF / 20 - 25 mins
+method
 
-tips:  
-save some of the stuffing for topping the dough  
-rest dough once  
-deflate dough and roll  
-stuff dough and roll again gently to form round shape  
-top with some of the cheese before baking
+shape:
+- save some of the stuffing for topping the dough
+- rest dough once
+- deflate dough and roll
+- stuff and roll gently into a round
+- brush with egg yolk and top with reserved cheese
 
+bake:
+- bake at 180°C | 350°F for 20–25 min
+- garnish with parsley
+
+target result:
+- round golden loaf
+- salty feta filling and melted cheese topping

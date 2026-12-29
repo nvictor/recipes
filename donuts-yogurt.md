@@ -1,13 +1,21 @@
-# yogurt donuts / beignets au yaourt
+yogurt donuts - beignets au yaourt
 
-100% -- 2 pots flour  
-% -- 2 pots yogurt  
-% -- 1 tsp baking powder
+ingredients
 
-mix and put inside piping bag
+dough:
+- flour - 2 pots, 100%
+- yogurt - 2 pots
+- baking powder - 1 tsp
 
-pipe and fry mini donuts on medium heat
+method
 
-tips:  
-use cooking scissors to cut mini donuts
+shape:
+- mix and transfer to a piping bag
+- pipe mini donuts and cut with kitchen scissors
 
+fry:
+- fry over medium heat
+
+target result:
+- small golden donuts
+- soft centers with a yogurt tang

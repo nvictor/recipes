@@ -1,22 +1,29 @@
-# pancake
+pancake
 
-wet ingredients:  
-1 egg  
-¼ cup sugar  
-½ cup milk  
-salt (1 pich)  
-1½ tbsp oil  
-1 tsp vanilla essence
+ingredients
 
-** whisk **
+wet ingredients:
+- egg - 1
+- sugar - ¼ cup
+- milk - ½ cup
+- salt - 1 pinch
+- oil - 1½ tbsp
+- vanilla essence - 1 tsp
 
-dry ingredients:  
-1 cup flour  
-1 tsp baking powder
+dry ingredients:
+- flour - 1 cup
+- baking powder - 1 tsp
 
-** mix **
+method
 
-** use greased pan **
+batter:
+- whisk wet ingredients
+- mix dry ingredients and combine with wet ingredients
 
-** flip when bubbles form on the top then cook for 2 more minutes **
+pan:
+- use a greased pan
+- flip when bubbles form on top and cook for 2 more min
 
+target result:
+- soft pancakes with golden surfaces
+- light vanilla sweetness

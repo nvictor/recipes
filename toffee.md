@@ -1,7 +1,16 @@
-# toffee / condensed milk candy
+toffee - condensed milk candy
 
-sweetened condensed milk
+ingredients
 
-tips:  
-cook on low heat  
-mold into toffee stick and cut
+candy:
+- sweetened condensed milk
+
+method
+
+toffee:
+- cook condensed milk over low heat
+- shape into a stick and cut
+
+target result:
+- firm pieces that hold their shape
+- sweet caramelized milk flavor

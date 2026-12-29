@@ -1,23 +1,35 @@
-# roasted potatoes
+roasted potatoes
 
-parboil:  
-potatoes  
-baking soda  
-water  
-salt
+ingredients
 
-bake:  
-oil  
-parboiled potatoes (shake them*)  
-garlic cloves
+parboil:
+- potatoes
+- baking soda
+- water
+- salt
 
-garnish:  
-rosemary  
-thyme  
-sage  
-parsley  
-grated parmesan
+bake:
+- oil
+- parboiled potatoes
+- [allium] garlic cloves
 
-bake:  
-200ºC / 400ºF / 30 - 40 mins (half time each side)
+garnish:
+- rosemary
+- thyme
+- sage
+- [apiaceae] parsley
+- grated parmesan
 
+method
+
+parboil:
+- parboil the potatoes in water with baking soda and salt
+- shake the potatoes
+
+roast:
+- roast with oil and garlic at 200°C | 400°F for 30–40 min, turning halfway
+- finish with herbs and parmesan
+
+target result:
+- crisp rough edges and soft centers
+- garlic, herbs and parmesan aroma

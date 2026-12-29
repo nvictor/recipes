@@ -1,38 +1,55 @@
-# meat yam stew - ragoût d'ignames
+meat yam stew - ragoût d'ignames
 
-proteins:  
-meat (chicken | beef | smoked turkey | goat meat)
+ingredients
 
-main seasoning:  
-[piperaceae] black pepper  
-salt
+proteins:
+- meat (chicken | beef | smoked turkey | goat meat)
 
-aromatics:  
-[lauraceae] bay leaves
+main seasoning:
+- [piperaceae] black pepper
+- salt
 
-broth:  
-meat  
-[allium] diced onions  
-[allium] garlic paste  
-[zingiberaceae] ginger paste  
-main seasoning
+aromatics:
+- [lauraceae] bay leaves
 
-pre-cooked tomato puree:  
-[solanum] tomato puree  
-diced onions  
-baking soda
+broth:
+- meat
+- [allium] diced onions
+- [allium] garlic paste
+- [zingiberaceae] ginger paste
+- main seasoning
 
-veggies:  
-diced yam
+pre-cooked tomato puree:
+- [solanum] tomato puree
+- [allium] diced onions
+- baking soda
 
-stew:  
-pre-cooked tomato puree  
-broth  
-meat  
-veggies  
-main seasoning
+veggies:
+- diced yam
 
-garnish:  
-[apiaceae] fresh parsley  
-[capsicum] scotch bonnet | green habaneros
+stew:
+- pre-cooked tomato puree
+- broth
+- meat
+- veggies
+- main seasoning
 
+garnish:
+- [apiaceae] fresh parsley
+- [capsicum] scotch bonnet | green habaneros
+
+method
+
+broth:
+- prepare the broth with meat, onions, garlic, ginger, bay leaves and main seasoning
+
+tomato puree:
+- pre-cook tomato puree with diced onions and baking soda
+
+stew:
+- cook yam with tomato puree, broth, meat and main seasoning
+- garnish with parsley and peppers
+
+target result:
+- tender yam and meat
+- tomato sauce with bay and ginger notes

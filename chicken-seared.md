@@ -1,24 +1,36 @@
-# seared chicken
+seared chicken
 
-main seasoning:  
-[piperaceae] black pepper  
-chicken seasoning  
-salt
+ingredients
 
-extra seasoning:  
-[capsicum] paprika  
-[allium] onion powder | onion paste  
-[allium] garlic powder | garlic paste  
-[apiaceae] parsley paste
+main seasoning:
+- [piperaceae] black pepper
+- chicken seasoning
+- salt
 
-seasoned chicken:  
-boneless chicken thighs | chicken tenders  
-main seasoning  
-extra seasoning
+extra seasoning:
+- [capsicum] paprika
+- [allium] onion powder | onion paste
+- [allium] garlic powder | garlic paste
+- [apiaceae] parsley paste
 
-** rest for 1h or 2h **
+seasoned chicken:
+- boneless chicken thighs | chicken tenders
+- main seasoning
+- extra seasoning
 
-seared chicken:  
-oil | fat  
-seasoned chicken
+seared chicken:
+- oil | fat
+- seasoned chicken
 
+method
+
+season:
+- coat the chicken with both seasonings
+- rest for 1 or 2 hr
+
+sear:
+- sear the seasoned chicken in oil or fat
+
+target result:
+- browned surface
+- garlic and paprika flavor

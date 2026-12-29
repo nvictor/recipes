@@ -1,22 +1,30 @@
-# garlic cheese bread
+garlic cheese bread
 
-main seasoning:  
-garlic powder   
-italian seasoning
+ingredients
 
-topping:  
-1 stick melted butter  
-main seasoning
+main seasoning:
+- [allium] garlic powder
+- italian seasoning
 
-cheese bread:  
-1 can biscuits  
-topping  
-shredded cheddar cheese
+topping:
+- melted butter - 1 stick
+- main seasoning
 
-bake:  
-180ºC / 350ºF / 30 - 35 min
+cheese bread:
+- biscuits - 1 can
+- topping
+- shredded cheddar cheese
 
-tips:  
-separate each biscuit dough into two  
-form small balls and apply topping
+method
 
+shape:
+- split each biscuit in two
+- form small balls and coat with the seasoned butter
+- add shredded cheddar
+
+bake:
+- bake at 180°C | 350°F for 30–35 min
+
+target result:
+- golden biscuit pieces
+- melted cheddar and garlic butter aroma

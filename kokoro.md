@@ -1,18 +1,31 @@
-# fried cornstick / kokoro
+fried cornstick - kokoro
 
-dough:  
-100% — [  
-    1 cup white corn meal  
-    1 cup yellow corn meal  
-]  
-% — 12 g — 1 tbsp sugar  
-% — 2.8 g — ½ tsp salt  
-% — g — ½ tsp cayenne
+ingredients
 
-deep frying:  
-oil
+cornmeal blend:
+- white corn meal - 1 cup
+- yellow corn meal - 1 cup
 
-tips:  
-gradually add boiling water to dough mix  
-steam for 5 mins with a tiny bit of water  
-roll dough into long pointy sticks 
+dough:
+- cornmeal blend - 100%
+- sugar - 1 tbsp, 12 g
+- salt - ½ tsp, 2.8 g
+- [capsicum] cayenne - ½ tsp
+- boiling water
+
+deep frying:
+- oil
+
+method
+
+dough:
+- add boiling water gradually to dough mix
+- steam for 5 min with a tiny bit of water
+- roll dough into long pointy sticks
+
+fry:
+- deep-fry in oil
+
+target result:
+- crisp tapered corn sticks
+- sweet corn flavor with cayenne heat

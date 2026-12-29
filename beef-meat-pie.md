@@ -1,41 +1,54 @@
-# beef meat pie
+beef meat pie
 
-needs:  
-ground beef
+ingredients
 
-main seasoning:  
-seasoning cube - 1 tbsp  
-[allium + zingiberaceae] curry powder - 1 tsp  
-salt - 1 tsp
+main seasoning:
+- seasoning cube - 1 tbsp
+- [allium + zingiberaceae] curry powder - 1 tsp
+- salt - 1 tsp
 
-diced veggies:  
-[apiaceae] diced carrots - ½ cup  
-[solanum] diced potatoes - ½ cup  
-[capsicum] diced habanero  
-[allium] diced onions - ½ cup
+diced veggies:
+- [apiaceae] diced carrots - ½ cup
+- [solanum] diced potatoes - ½ cup
+- [capsicum] diced habanero
+- [allium] diced onions - ½ cup
 
-cooked ground beef:  
-oil  
-ground beef - 1 lb
+cooked ground beef:
+- oil
+- ground beef - 1 lb
 
-filling:  
-cooked ground beef  
-diced veggies  
-[allium] garlic paste -  ½ tbsp  
-[zingiberaceae] ginger paste -  ½ tbsp  
-main seasoning
+filling:
+- cooked ground beef
+- diced veggies
+- [allium] garlic paste - ½ tbsp
+- [zingiberaceae] ginger paste - ½ tbsp
+- main seasoning
 
-dough:  
-flour - 3 cup  
-butter - 1 stick -  ½ cup  
-cold water - ½ cup  
-baking powder - 1 tsp  
-sugar - 1 tsp
+dough:
+- flour - 3 cups
+- butter - 1 stick, ½ cup
+- cold water - ½ cup
+- baking powder - 1 tsp
+- sugar - 1 tsp
 
-** rest dough for 30 min **
+egg wash:
+- egg - 1
 
-** 1 egg for egg wash **
+method
 
-bake:  
-180ºC / 350ºF / 30 mins
+filling:
+- cook the ground beef in oil
+- combine with diced vegetables, garlic paste, ginger paste and main seasoning
 
+dough:
+- mix the dough ingredients
+- rest the dough for 30 min
+
+bake:
+- fill the dough with the beef mixture
+- brush with egg wash
+- bake at 180°C | 350°F for 30 min
+
+target result:
+- golden buttery crust
+- savory beef filling with diced vegetables

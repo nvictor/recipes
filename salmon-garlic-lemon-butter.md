@@ -1,39 +1,52 @@
-# garlic lemon butter salmon
+garlic lemon butter salmon
 
-needs:  
-salmon fillets or cubed
+ingredients
 
-main seasoning:  
-[piperaceae] black pepper  
-** add favorite seasoning **  
-[allium] onion powder  
-[allium] garlic powder  
-salt
+protein:
+- salmon fillets | salmon cubes
 
-extra seasoning:  
-[apiaceae] dried parsley   
-[capsicum] paprika   
-[salt, celery seed/salt, red pepper, black pepper, paprika] old bay
+main seasoning:
+- [piperaceae] black pepper
+- favorite seasoning
+- [allium] onion powder
+- [allium] garlic powder
+- salt
 
-seasoned salmon:  
-main seasoning  
-extra seasoning  
-salmon
+extra seasoning:
+- [apiaceae] dried parsley
+- [capsicum] paprika
+- [salt, celery seed/salt, red pepper, black pepper, paprika] old bay
 
-seared salmon:  
-oil  
-unsalted butter  
-seasoned salmon
+seasoned salmon:
+- main seasoning
+- extra seasoning
+- salmon
 
-** sear 5 min on one side and 2 min on the other and remove **
+seared salmon:
+- oil
+- unsalted butter
+- seasoned salmon
 
-sauce:  
-butter  
-honey | agave syrup  
-[citrus] lemon juice
+sauce:
+- butter
+- honey | agave syrup
+- [citrus] lemon juice
 
-** put fillets back into sauce and base them for 5 min **
+garnish:
+- [apiaceae] fresh parsley
 
-garnish:  
-[apiaceae] fresh parsley
+method
 
+sear:
+- coat salmon with main and extra seasoning
+- sear in oil and unsalted butter for 5 min on one side and 2 min on the other
+- remove the salmon
+
+sauce:
+- combine butter, honey or agave and lemon juice
+- return salmon to the sauce and baste for 5 min
+- garnish with fresh parsley
+
+target result:
+- browned salmon with a glossy coating
+- sweet lemon butter with garlic and parsley

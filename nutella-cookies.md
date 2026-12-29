@@ -1,13 +1,21 @@
-# nutella cookies
+nutella cookies
 
-100% — 120 g — 1 cup flour
+ingredients
 
-50% — 60 g — 1 large egg  
-250% — 300 g — 1 cup nutella
+dough:
+- flour - 1 cup, 120 g, 100%
+- large egg - 1, 60 g, 50%
+- nutella - 1 cup, 300 g, 250%
 
-bake:  
-350ºC / 180ºF / 8 - 10 mins
+method
 
-tips:  
-fold in flour gradually in 3 additions
+dough:
+- combine the egg and nutella
+- fold in flour gradually in 3 additions
 
+bake:
+- bake at 180°C | 350°F for 8–10 min
+
+target result:
+- chocolate brown cookies
+- hazelnut and cocoa flavor

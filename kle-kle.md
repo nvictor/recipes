@@ -1,21 +1,31 @@
-# kle-kle / fried dough / galette de farine de maïs
+kle-kle - fried dough - galette de farine de maïs
 
-100% — 240 g — 2 cup flour  
-20% — 48 g — 4 tbsp sugar  
-1.2% — 2.8 g — ½ tsp salt  
-1% — 2.37 g — 1 tsp ground nutmeg
+ingredients
 
-80% — 192 ml water  
-6% — 14.125 g — ⅛ stick — 1 tbsp softened butter
+dough:
+- flour - 2 cups, 240 g, 100%
+- sugar - 4 tbsp, 48 g, 20%
+- salt - ½ tsp, 2.8 g, 1.2%
+- ground nutmeg - 1 tsp, 2.37 g, 1%
+- water - 192 ml, 80%
+- softened butter - 1 tbsp, ⅛ stick, 14.125 g, 6%
 
-oil
+frying:
+- oil
 
-tips:  
-mix quarter flour with half water  
-combine sugar, nutmeg, butter, salt with other half of water on low heat  
-mixing batter  
-gradually add flour to form firm dough  
-once cooled mix in remaining flour  
-form sticks on dusted surface  
-fry on medium heat 
+method
 
+dough:
+- mix ¼ of the flour with ½ of the water
+- combine sugar, nutmeg, butter, salt and the remaining water over low heat
+- mix into the batter
+- add flour gradually to form firm dough
+- let cool and mix in the remaining flour
+
+fry:
+- form sticks on dusted surface
+- fry on medium heat
+
+target result:
+- crisp fried sticks
+- light nutmeg sweetness

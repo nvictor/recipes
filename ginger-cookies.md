@@ -1,41 +1,38 @@
-# ginger cookies
+ginger cookies
 
-1 egg ~ 50 g
+ingredients
 
-** beat **
+base:
+- egg - 1, ~ 50 g
+- softened butter - 1¾ sticks, ~ 200 g
+- powdered sugar - ~ 150 g, 1¼ in an unspecified unit
 
-1¾ sticks ~ 200 g softened butter
+dry ingredients:
+- [zingiberaceae] ginger powder - 1 tbsp
+- cinnamon powder - 1 tsp
+- salt - ¼ tsp
+- unsweetened cocoa powder - 1 tbsp
+- all-purpose flour - 2½ cups, ~ 300 g
 
-** mix **
+method
 
-1¼ ~ 150 g powdered sugar:
+dough:
+- beat the egg
+- mix in butter, then powdered sugar
+- mix in ginger, cinnamon and salt
+- sieve in cocoa powder
+- sift in flour gradually
+- mix with hands until combined
+- rest dough for 1 hr
 
-** mix **
+shape:
+- place the dough between sheets of parchment
+- roll to ¼ inch ~ 6 mm thickness
+- cut cookie shapes and decorate
 
-1 tbsp ginger powder  
-1 tsp cinnamon powder  
-¼ tsp salt
+bake:
+- bake at 170°C | 340°F for 18–20 min
 
-** mix **
-
-1 tbsp unsweetened cocoa powder
-
-** sieve in cocoa powder **
-
-2½ cup flour ~ 300 g all purpose flour
-
-** gradually sieve in flour **
-
-** mix with hands until combined **
-
-** rest dough for 1 hour **
-
-** place between parchment paper sheets **
-
-** roll to ¼ inch ~ 6mm thickness **
-
-** cut cookie shapes and decorate **
-
-bake:  
-170ºC / 340ºF / 18 - 20 min
-
+target result:
+- defined cookie shapes
+- warm ginger and cinnamon with a cocoa note

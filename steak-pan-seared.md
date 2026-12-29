@@ -1,30 +1,44 @@
-# pan-seared steak
+pan-seared steak
 
-needs:  
-steak (ribeye)
+ingredients
 
-seasoning:  
-[piperaceae] black pepper  
-salt
+protein:
+- ribeye steak
 
-** or steak seasoning **
+seasoning:
+- [piperaceae] black pepper
+- salt
 
-seasoned steak:  
-dry steak  
-seasoning  
-oil
+alternative:
+- steak seasoning instead of salt and pepper
 
-fry on medium high
+searing:
+- seasoned steak
+- oil
 
-medium rare  
-1 min per side for ½ inch thickness  
-take off at 130°F (54°C) -- it will cook to 135°F (57°C)
+basting:
+- butter
+- aromatics
 
-well done  
-2 min per side for  ½ inch thickness  
-take off at 155°F (68°C) -- it will cook to 160°F (71°C)
+method
 
-redude heat  
-baste in butter and aromatics  
-rest for at least 10 min to let juice redistribute
+sear:
+- dry the steak and season it
+- sear in oil over medium-high heat
 
+medium rare:
+- sear a ½-inch steak for 1 min per side
+- remove at 54°C | 130°F for a final temperature of 57°C | 135°F
+
+well done:
+- sear a ½-inch steak for 2 min per side
+- remove at 68°C | 155°F for a final temperature of 71°C | 160°F
+
+finish:
+- reduce heat
+- baste in butter and aromatics
+- rest for at least 10 min to let the juices redistribute
+
+target result:
+- browned crust
+- aromatic butter coating and rested juices

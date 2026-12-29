@@ -1,32 +1,48 @@
-# salad: creamy pasta
+salad: creamy pasta
 
-proteins:  
-diced ham 
+ingredients
 
-main seasoning:  
-[piperaceae] black pepper  
-salt
+proteins:
+- diced ham
 
-extra seasoning:  
-ranch seasoning  
-garlic salt | garlic powder
+main seasoning:
+- [piperaceae] black pepper
+- salt
 
-cooked pasta:  
-rotini  
-water
+extra seasoning:
+- ranch seasoning
+- [allium] garlic salt | garlic powder
 
-veggies:  
-frozen peas
+cooked pasta:
+- rotini
+- water
 
-dressing:  
-mayonnaise and buttermilk (3 to 1 ratio)  
-main seasoning  
-extra seasoning
+veggies:
+- frozen peas
 
-salad:  
-cooked pasta  
-dressing  
-diced ham
+dressing:
+- mayonnaise and buttermilk - 3:1
+- main seasoning
+- extra seasoning
 
-**refrigerate for about 1h**
+salad:
+- cooked pasta
+- dressing
+- diced ham
+- peas
 
+method
+
+pasta:
+- cook rotini in water
+
+dressing:
+- mix mayonnaise and buttermilk with both seasonings
+
+salad:
+- toss pasta with dressing, peas and diced ham
+- refrigerate for about 1 hr
+
+target result:
+- chilled rotini with creamy ranch dressing
+- pieces of ham and peas throughout

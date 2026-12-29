@@ -1,24 +1,35 @@
-# hamburger buns
+hamburger buns
 
-tangzhong:  
-100% — 20 g — 2 tbsp flour
+ingredients
 
-300% — 60 ml — 4 tbsp lukewarm milk  
-150% — 30 ml — 2 tbsp lukewarm water
+tangzhong:
+- flour - 2 tbsp, 20 g, 100%
+- lukewarm milk - 4 tbsp, 60 ml, 300%
+- lukewarm water - 2 tbsp, 30 ml, 150%
 
-dough:  
-100% — 240 g — 2 cup flour  
-10% — 24 g — 2 tbsp sugar  
-2.9% — 7 g — 2¼ tsp — 1 packet dry yeast  
-2.3% — 5.6 g — 1 tsp salt
+dough:
+- flour - 2 cups, 240 g, 100%
+- sugar - 2 tbsp, 24 g, 10%
+- dry yeast - 1 packet, 2¼ tsp, 7 g, 2.9%
+- salt - 1 tsp, 5.6 g, 2.3%
+- milk - ½ cup, 118 ml, 49%
+- small egg yolks - 2, 30 g, 12.5%
+- softened butter - 1 tbsp, ¼ stick, 28.25 g, 11.8%
+- tangzhong
 
-49% — 118 ml — ½ cup milk  
-12.5% — 30 g — 2 small egg yolks  
-11.8% — 28.25 g — ¼ stick — 1 tbsp softened butter
+wash:
+- egg - 1
+- milk - a splash
 
-wash:   
-1 egg and a splash of milk
+method
 
-bake:  
-180ºC / 350ºF / 20 - 25 mins
+dough:
+- incorporate tangzhong into the dough
+- brush buns with egg and milk
 
+bake:
+- bake at 180°C | 350°F for 20–25 min
+
+target result:
+- soft, springy crumb
+- golden egg-washed tops

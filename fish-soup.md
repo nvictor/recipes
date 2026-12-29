@@ -1,45 +1,63 @@
-# fish soup - soupe de poisson - lanmoumou dessi
+fish soup - soupe de poisson - lanmoumou dessi
 
-proteins:  
-fish (tilapia)
+ingredients
 
-main seasoning:  
-[piperaceae] black pepper  
-seasoning cube  
-salt
+proteins:
+- fish (tilapia)
 
-blended seasoning:  
-[allium] onion paste  
-[allium] garlic paste  
-[zingiberaceae] ginger paste  
-[apiaceae] anise | fennel  
-salt
+main seasoning:
+- [piperaceae] black pepper
+- seasoning cube
+- salt
 
-seasoned fish (for 30 mins or more):  
-fish  
-blended seasoning
+blended seasoning:
+- [allium] onion paste
+- [allium] garlic paste
+- [zingiberaceae] ginger paste
+- [apiaceae] anise | fennel
+- salt
 
-pre-cooked tomato puree:  
-[allium] blended onions  
-[solanum] blended tomato puree  
-[capsicum]  blended bell peppers  
-[lauraceae] bay leaves
+seasoned fish:
+- fish
+- blended seasoning
 
-veggies:  
-[apiaceae] chunked carrots
+pre-cooked tomato puree:
+- [allium] blended onions
+- [solanum] blended tomato puree
+- [capsicum] blended bell peppers
+- [lauraceae] bay leaves
 
-soup:  
-oil  
-[allium] diced onions  
-[solanum] tomato paste  
-blended seasoning  
-pre-cooked tomato puree  
-water  
-seasoned fish  
-veggies  
-main seasoning
+veggies:
+- [apiaceae] chunked carrots
 
-garnish:  
-[allium] sliced onions  
-[capsicum] scotch bonnet | hungarian wax | habanero peppers
+soup:
+- oil
+- [allium] diced onions
+- [solanum] tomato paste
+- blended seasoning
+- pre-cooked tomato puree
+- water
+- seasoned fish
+- veggies
+- main seasoning
 
+garnish:
+- [allium] sliced onions
+- [capsicum] scotch bonnet | hungarian wax | habanero peppers
+
+method
+
+seasoned fish:
+- coat fish with blended seasoning for at least 30 min
+
+tomato puree:
+- pre-cook the blended onions, tomato puree and bell peppers with bay leaves
+
+soup:
+- combine oil, diced onions, tomato paste, blended seasoning, pre-cooked tomato puree and water
+- cook the fish and carrots in the soup with main seasoning
+- garnish with onions and peppers
+
+target result:
+- tender fish in a tomato broth
+- aromatic ginger and chile heat

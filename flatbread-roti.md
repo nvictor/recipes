@@ -1,14 +1,24 @@
-# flat bread / roti
+flat bread - roti
 
-100% — 240 g — 2 cup whole wheat flour  
-1.2% — 2.8 g — ½ tsp salt
+ingredients
 
-water  
-   
-oil or ghee
+dough:
+- whole wheat flour - 2 cups, 240 g, 100%
+- salt - ½ tsp, 2.8 g, 1.2%
+- water
 
-tips:  
-add enough water for firm consistency  
-cook on stove top (or open flame)  
-add oil or ghee after cooking
+finish:
+- oil | ghee
 
+method
+
+dough:
+- add enough water for firm consistency
+
+cook:
+- cook on stove top (or open flame)
+- add oil or ghee after cooking
+
+target result:
+- firm, pliable whole wheat flatbread
+- light sheen of oil or ghee

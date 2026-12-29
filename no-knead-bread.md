@@ -1,35 +1,40 @@
-# no knead bread
+no knead bread
 
-dry:  
-3½ cup ~ 15⅛ oz bread flour  
-1½ tsp salt  
-¼ tsp instant yeast
+ingredients
 
-** mix **
+dry ingredients:
+- bread flour - 3½ cups, ~ 15⅛ oz
+- salt - 1½ tsp
+- instant yeast - ¼ tsp
 
-wet:  
-⅞ cup ~ 7 oz water  
-½ cup ~ 4 oz beer  
-1 tbsp white vinegar
+wet ingredients:
+- water - ⅞ cup, ~ 7 oz
+- beer - ½ cup, ~ 4 oz
+- white vinegar - 1 tbsp
 
-** mix **
+method
 
-bulk rise:  
-** rest for at least 8 to 18 h **
+bulk rise:
+- mix the dry ingredients
+- mix in the wet ingredients
+- rest for 8–18 hr
 
-fold:  
-** fold 8 time relax for 15 min **
+fold:
+- fold 8 times and relax for 15 min
 
-shape:  
-** flour work board **  
-** tap into 8x6 rectangle **  
-** roll and seal **  
-** place into greased loaf pan **
+shape:
+- flour work board
+- pat into an 8 × 6 rectangle
+- roll and seal
+- place into greased loaf pan
 
-proofing / second rise:  
-** proof for 1 to 1½ h **  
-** half way through proofing preheat dutch oven **
+second rise:
+- proof for 1–1½ hr
+- preheat the dutch oven halfway through proofing
 
-bake in closed dutch oven:  
-245ºC / 475ºF / 30 min
+bake:
+- bake in the closed dutch oven at 245°C | 475°F for 30 min
 
+target result:
+- well-risen loaf with a browned crust
+- slight tang from beer and vinegar

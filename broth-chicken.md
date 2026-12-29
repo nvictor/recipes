@@ -1,29 +1,33 @@
-# broth: chicken
+broth: chicken
 
-main seasoning:  
-[piperaceae] black pepper  
-chicken seasoning cube  
-salt
+ingredients
 
-extra seasoning:  
-[apiaceae] anise | fennel  
-[lamiaceae] rosemary
+main seasoning:
+- [piperaceae] black pepper
+- chicken seasoning cube
+- salt
 
-broth:  
-chicken  
-[allium] diced onions  
-[allium] garlic paste  
-[zingiberaceae] ginger paste  
-[apiaceae] parsley paste  
-[citrus, vinegar, sinapis alba] mustard  
-main seasoning  
-extra seasoning  
-water
+extra seasoning:
+- [apiaceae] anise | fennel
+- [lamiaceae] rosemary
 
-meat water ratio:  
-1 part chicken  
-½ part water
+broth:
+- chicken
+- [allium] diced onions
+- [allium] garlic paste
+- [zingiberaceae] ginger paste
+- [apiaceae] parsley paste
+- [citrus, vinegar, sinapis alba] mustard
+- main seasoning
+- extra seasoning
+- water
 
-cooking time:  
-15 min
+method
 
+broth:
+- use 1 part chicken to ½ part water
+- cook the broth for 15 min
+
+target result:
+- savory chicken flavor
+- herbal aroma with a hint of mustard

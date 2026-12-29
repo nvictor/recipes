@@ -1,11 +1,21 @@
-# nougat / lougat / peanut brittle
+nougat - lougat - peanut brittle
 
-100% — 1 cup peanut powder  
-50% — ½ cup sugar
+ingredients
 
-tips:  
-caramelize sugar on low heat  
-add peanut powder  
-flatten but rolling under parchment paper  
-cut and shape
+brittle:
+- peanut powder - 1 cup, 100%
+- sugar - ½ cup, 50%
 
+method
+
+caramel:
+- caramelize sugar on low heat
+- add peanut powder
+
+shape:
+- roll flat under parchment paper
+- cut and shape
+
+target result:
+- firm caramel pieces
+- concentrated peanut flavor

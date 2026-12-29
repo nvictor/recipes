@@ -1,25 +1,35 @@
-# oven baked chicken wings
+oven baked chicken wings
 
-main seasoning:  
-[capsicum] cayenne pepper  
-salt
+ingredients
 
-extra seasoning:  
-[allium] onion powder  
-[allium] garlic powder  
-[capsicum] paprika  
-baking soda
+main seasoning:
+- [capsicum] cayenne pepper
+- salt
 
-seasoned wings:  
-wings  
-main seasoning  
-extra seasoning
+extra seasoning:
+- [allium] onion powder
+- [allium] garlic powder
+- [capsicum] paprika
+- baking soda
 
-** use a grid so you don't have to flip mid cooking **
+seasoned wings:
+- wings
+- main seasoning
+- extra seasoning
 
-bake:  
-200°C / 390°F / 20 min
+garnish:
+- butter glaze
 
-garnish:  
-butter glaze
+method
 
+season:
+- coat wings with both seasonings
+- place on a rack to avoid flipping halfway through cooking
+
+bake:
+- bake at 200°C | 390°F for 20 min
+- finish with butter glaze
+
+target result:
+- browned wings with a glossy finish
+- buttery garlic and cayenne flavor

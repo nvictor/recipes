@@ -1,33 +1,43 @@
-# chin-chin / atchonmon / petit cailloux (au chocolat)
+chin-chin - atchonmon - petit cailloux (au chocolat)
 
-100% — 240 g — 2 cup flour  
-20% — 48 g — 4 tbsp sugar  
-12% — 28.25 g — ¼ stick — 1 tbsp softened butter  
-1% — 2.37 g — 1 tsp ground nutmeg
+ingredients
 
-14.6% — 35 g — 1 small egg  
-12% — 28 ml lukewarm half and half
+plain dough:
+- flour - 2 cups, 240 g, 100%
+- sugar - 4 tbsp, 48 g, 20%
+- softened butter - 1 tbsp, ¼ stick, 28.25 g, 12%
+- ground nutmeg - 1 tsp, 2.37 g, 1%
+- small egg - 1, 35 g, 14.6%
+- lukewarm half-and-half - 28 ml, 12%
 
-\****
+cocoa dough:
+- flour - 1 cup, 120 g, 100%
+- cocoa powder - 48 g, 40%
+- sugar - 2 tbsp, 24 g, 20%
+- softened butter - 1 tbsp, ⅛ stick, 14.125 g, 12%
+- vanilla extract - ⅓ tsp, 1.4 g, 1.2%
+- egg yolk (small) - 1, 12 g, 10%
+- lukewarm half-and-half - 12 ml, 10%
 
-100% — 120 g — 1 cup flour  
-40% — 48 g — cocoa powder  
-20% — 24 g — 2 tbsp sugar  
-12% — 14.125 g — ⅛ stick — 1 tbsp softened butter  
-1.2% — 1.4 g — ⅓ tsp vanilla extract
+frying:
+- oil
 
-10% — 12 g — 1 egg yolk (small)  
-10% — 12 ml lukewarm half and half
+method
 
-oil
+plain dough:
+- sift flour
+- add sugar and nutmeg
+- add butter and mix to form a sandy dough
+- make a well and add 1 egg and half-and-half
+- form the dough and let it rest
 
-tips:  
-sift flour  
-add sugar and nutmeg  
-add butter and mix to form a sandy dough  
-make whole and add 1 egg and milk  
-form dough and let rest  
-proceed in similar fashion for cocoa coated dough  
-on dusted area roll and cut into small squares  
-fry
+cocoa dough:
+- follow the same process with the cocoa dough ingredients for the cocoa-coated version
 
+fry:
+- roll out on a dusted surface and cut into small squares
+- fry in oil
+
+target result:
+- crisp bite-sized squares
+- nutmeg in the plain pieces and cocoa in the chocolate pieces

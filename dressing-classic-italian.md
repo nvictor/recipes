@@ -1,26 +1,34 @@
-# dressing: classic italian
+dressing: classic italian
 
-**vinaigrette with italian herbs and parmesan and less oil***
+ingredients
 
-2 tbs white wine vinegar  
-2 tbs lemon juice
+acid base:
+- white wine vinegar - 2 tbsp
+- lemon juice - 2 tbsp
 
-**mix well**
+dressing:
+- acid base
+- [apiaceae] finely chopped fresh parsley - 1 tbsp
+- honey - 1 tsp
+- dried oregano - 1 tsp
+- [allium] grated garlic clove - 1
+- dijon mustard - ½ tsp
+- thyme - ½ tsp
+- parmesan
+- extra-virgin olive oil - ¼ cup
 
-1 tbs finely chopped fresh parsley  
-1 tsp honey  
-1 tsp dried oregano  
-1 grated garlic clove  
-½ tsp dijon mustard  
-½ tsp thyme
+seasoning:
+- salt
+- [piperaceae] cracked black pepper
 
-**mix well**
+method
 
-¼ cup extra-virgin olive oil
+dressing:
+- mix vinegar with lemon juice
+- mix in parsley, honey, oregano, garlic, mustard, thyme and parmesan
+- blend in oil until creamy
+- season with salt and pepper
 
-** until creamy consistency**
-
-seasoning:  
-salt  
-cracked black pepper
-
+target result:
+- creamy vinaigrette with less oil than the classic version
+- bright acidity with italian herbs and parmesan

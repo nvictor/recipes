@@ -1,9 +1,21 @@
-# rice and peas - waakye - ayimolou
+rice and peas - waakye - ayimolou
 
-rice  
-[fabaceae] black eyed peas  
-akawun | potash | waakye
+ingredients
 
-** ratio of rice to black eyed peas  2:1 **  
-** ginger pairs well with rice and peas **
+rice and peas:
+- rice - 2 parts
+- [fabaceae] black-eyed peas - 1 part
+- akawun | potash | waakye
 
+pairing:
+- [zingiberaceae] ginger
+
+method
+
+rice and peas:
+- cook rice with black-eyed peas and akawun
+- pair with ginger if desired
+
+target result:
+- tender rice and peas
+- earthy bean flavor

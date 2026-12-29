@@ -1,16 +1,24 @@
-# chocolate ice cream
+chocolate ice cream
 
-heavy whipping cream | 1 pint | 473mL
+ingredients
 
-**whip to stiff peaks**
+base:
+- heavy whipping cream - 1 pint | 473 ml
+- sweetened condensed milk - 1 can | 14 oz
 
-sweetened condensed milk | 1 can | 14oz
+flavoring:
+- cocoa powder - ½ cup
 
-**mix to combine**
+method
 
-cocoa powder | ½ cup
+base:
+- whip to stiff peaks
+- mix in sweetened condensed milk
+- fold in cocoa powder and pour into a mold
 
-**fold and pour into mold**
+freeze:
+- freeze for at least 6 hr
 
-**freeze for a least 6 hours**
-
+target result:
+- creamy frozen texture
+- sweet cocoa flavor

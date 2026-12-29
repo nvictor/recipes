@@ -1,28 +1,34 @@
-# seafood boil
+seafood boil
 
-needs:  
-shrimps  
-crawfish  
-lobster tails  
-crab legs  
-sausage  
-boiled eggs
+ingredients
 
-main seasoning:  
-zatarain's crab boil  
-[salt, celery seed/salt, red pepper, black pepper, paprika] old bay
+seafood:
+- shrimp
+- crawfish
+- lobster tails
+- crab legs
 
-seafood boil:  
-water  
-[allium] sliced onion  
-[allium] diced garlic  
-main seasoning
+main seasoning:
+- zatarain's crab boil
+- [salt, celery seed/salt, red pepper, black pepper, paprika] old bay
 
-** boil corn, sausage, and eggs for 8 to 10 min  **
+seafood boil:
+- water
+- [allium] sliced onion
+- [allium] diced garlic
+- main seasoning
+- corn
+- sausage
+- hard boiled eggs
 
-corn  
-sausage  
-hard boiled eggs
+method
 
-** remove eggs and add seafood for 3 min max **
+boil:
+- season the water with onion, garlic and main seasoning
+- boil corn, sausage and eggs for 8–10 min
+- remove eggs and add seafood
+- boil for no more than 3 min
 
+target result:
+- seasoned shellfish, corn, sausage and eggs
+- garlic and crab boil aroma

@@ -1,32 +1,39 @@
-# condensed milk bread
+condensed milk bread
 
-makes 2 loaves
+ingredients
 
-100% — 400 g — 3¼ cup flour  
-9% — 36 g — 3 tbsp sugar  
-1.8% — 7 g — 2¼ tsp — 1 packet dry yeast  
-1.4% — 5.6 g — 1 tsp salt
+dough:
+- flour - 3¼ cups, 400 g, 100%
+- sugar - 3 tbsp, 36 g, 9%
+- dry yeast - 1 packet, 2¼ tsp, 7 g, 1.8%
+- salt - 1 tsp, 5.6 g, 1.4%
+- lukewarm milk - 250 ml, 62.5%
+- sweetened condensed milk - ¼ cup, 75 g, 18.8%
+- softened butter - ¼ cup, 50 g, 12.5%
+- medium egg - 1, 50 g, 12.5%
 
-62.5% — 250 ml lukewarm milk  
-18.8% — 75 g  — ¼ cup sweetened condensed milk  
-12.5% — 50 g — ¼ cup softened butter  
-12.5% — 50 g — 1 medium egg
+glaze:
+- softened butter - 3 tbsp, 45 g, 11.3%
+- sweetened condensed milk - 3 tbsp, 45 g, 11.3%
 
-glaze:  
-11.3% — 45 g — 3 tbsp softened butter  
-11.3% — 45 g — 3 tbsp sweetened condensed milk
+method
 
-bake:  
-180ºC / 350ºF / 20 - 25 mins
+dough:
+- mix milk, sweetened condensed milk, egg, sugar, yeast
+- add flour, salt and form dough
+- fold in butter last
+- knead dough until smooth and elastic
+- rest in an oiled bowl for at least 1 hr until doubled
 
-tips:  
-mix milk, sweetened condensed milk, egg, sugar, yeast  
-add flour, salt and form dough  
-fold in butter last  
-knead dough until smooth and elastic  
-rest in oiled bowl for at least an hour until double in size  
-punch air out and flatten dough out  
-roll dough on itself to form 2 loaves  
-cut rolled dough in many piece before placing into baking pan  
-glaze after baking
+shape:
+- punch down and flatten the dough
+- roll into 2 loaves
+- cut each of the 2 rolls into pieces before placing in the pan
 
+bake:
+- bake at 180°C | 350°F for 20–25 min
+- combine the glaze ingredients and glaze after baking
+
+target result:
+- soft, milky crumb
+- shiny sweet butter glaze

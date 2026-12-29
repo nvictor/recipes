@@ -1,25 +1,34 @@
-# corn beef patties
+corned beef patties
 
-dough:  
-100% — 240 g — 2 cup flour  
-2.3% — 5.6 g — 1 tsp salt  
-% — 2 g — ½ tsp sugar  
-% — 9.6 g — 2 tsp baking powder
+ingredients
 
-1 oz softened butter  
-¾ cup water
+dough:
+- flour - 2 cups, 240 g, 100%
+- salt - 1 tsp, 5.6 g, 2.3%
+- sugar - ½ tsp, 2 g
+- baking powder - 2 tsp, 9.6 g
+- softened butter - 1 oz
+- water - ¾ cup
 
-filling:  
-oil  
-onion  
-corn beef  
-all purpose seasoning
+filling:
+- oil
+- [allium] onion
+- corned beef
+- all purpose seasoning
 
-deep frying:  
-oil
+deep frying:
+- oil
 
-tips:  
-rest dough for about an hour  
-form small dough balls  
-add filling but keep ball shapes
+method
 
+shape:
+- rest the dough for about an hour
+- form small dough balls
+- add the corned beef filling while keeping the balls round
+
+fry:
+- deep-fry in oil
+
+target result:
+- round golden patties
+- savory corned beef and onion filling

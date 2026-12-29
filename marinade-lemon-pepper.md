@@ -1,18 +1,25 @@
-# marinade: lemon pepper
+marinade: lemon pepper
 
-[sweet]:  
-brown sugar | agave syrup
+ingredients
 
-[sour]:  
-[citrus, piperaceae] lemon pepper seasoning
+sweet:
+- brown sugar | agave syrup
 
-[spicy]:  
-[citrus, piperaceae] lemon pepper seasoning   
-[apiaceae] anise | fennel
+sour and spicy:
+- [citrus, piperaceae] lemon pepper seasoning
+- [apiaceae] anise | fennel
 
-\[salty]:  
-salt
+salty:
+- salt
 
-\[binding]:  
-oil
+binding:
+- oil
 
+method
+
+marinade:
+- mix the sweetener with lemon pepper, anise or fennel, salt and oil
+
+target result:
+- bright citrus and pepper flavor
+- lightly sweet anise aroma

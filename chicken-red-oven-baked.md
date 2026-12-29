@@ -1,9 +1,18 @@
-# oven baked red chicken
+oven baked red chicken
 
-TBD!
+ingredients
 
-paprika sauce? food coloring?
+protein:
+- chicken
 
-bake uncovered:  
-180°C / 350°F / 20 min
+coloring:
+- [capsicum] paprika sauce | food coloring, undecided
 
+method
+
+bake:
+- bake uncovered at 180°C | 350°F for 20 min
+
+target result:
+- red exterior
+- lightly browned surface

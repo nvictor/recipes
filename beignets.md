@@ -1,18 +1,30 @@
-# beignets
+beignets
 
-3½ containers | 350 g | flour  
-¾ container | 120 g | fine sugar  
-2 tsp | baking powder   
-1 tsp | salt   
-½ tsp | ground nutmeg 
+ingredients
 
-***mix well and make a well in the middle***
+dry ingredients:
+- flour - 350 g, 3½ containers
+- fine sugar - 120 g, ¾ container
+- baking powder - 2 tsp
+- salt - 1 tsp
+- ground nutmeg - ½ tsp
 
-½ container | plain yogurt  
-1 tsp | vanilla extract
+batter:
+- dry ingredients
+- plain yogurt - ½ container
+- vanilla extract - 1 tsp
+- water - 350 ml max, 2½ containers max
 
-***progressively add water***  
-2½ containers max | 350 ml max | water
+method
 
-***fry on medium heat***
+batter:
+- mix the dry ingredients and make a well in the center
+- add yogurt and vanilla
+- add water gradually
 
+fry:
+- fry over medium heat
+
+target result:
+- soft interior with a golden crust
+- light nutmeg and vanilla flavor

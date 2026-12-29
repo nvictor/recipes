@@ -1,47 +1,63 @@
-# potato soup pie
+potato soup pie
 
-proteins:  
-bacon  
-sausage
+ingredients
 
-main seasoning:  
-[piperaceae] black pepper  
-[piperaceae] white pepper  
-salt
+proteins:
+- bacon
+- sausage
 
-extra seasoning:  
-[allium] onion powder  
-[allium] garlic powder
+main seasoning:
+- [piperaceae] black pepper
+- [piperaceae] white pepper
+- salt
 
-[1:1 ratio, optional] roux: up  
-butter  
-flour
+extra seasoning:
+- [allium] onion powder
+- [allium] garlic powder
 
-pre-cooked potatoes:  
-[solanum] chunked potatoes  
-water  
-salt
+optional roux:
+- butter - 1 part
+- flour - 1 part
 
-fried veggies:  
-oil | duck fat  
-bacon  
-[allium] diced onions  
-[apiaceae] diced carrots  
-[apiaceae] diced celery  
-[fabaceae] peas  
-main seasoning  
-extra seasoning
+pre-cooked potatoes:
+- [solanum] chunked potatoes
+- water
+- salt
 
-soup:  
-fried veggies  
-pre-cooked potatoes  
-roux  
-meat broth  
-half n half
+fried veggies:
+- oil | duck fat
+- bacon
+- [allium] diced onions
+- [apiaceae] diced carrots
+- [apiaceae] diced celery
+- [fabaceae] peas
+- main seasoning
+- extra seasoning
 
-pie:  
-puff pastry
+soup:
+- fried veggies
+- pre-cooked potatoes
+- roux, optional
+- meat broth
+- half-and-half
 
-[middle rack] bake:  
-210ºC | 410ºF | 30 — 35 mins
+pie:
+- puff pastry
 
+method
+
+preparation:
+- pre-cook potato chunks in salted water
+- fry the vegetables with bacon, oil or duck fat and both seasonings
+
+soup:
+- combine the fried vegetables, sausage, potatoes, broth and half-and-half
+- thicken with the optional roux
+
+pie:
+- cover with puff pastry
+- bake on the middle rack at 210°C | 410°F for 30–35 min
+
+target result:
+- golden puff pastry
+- creamy potato filling with bacon and vegetables

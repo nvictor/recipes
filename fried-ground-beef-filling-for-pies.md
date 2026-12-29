@@ -1,28 +1,41 @@
-# fried ground beef filling for pies
+fried ground beef filling for pies
 
-proteins:  
-ground beef
+ingredients
 
-main seasoning:  
-seasoning cube  
-curry powder  
-black pepper  
-salt
+proteins:
+- ground beef
 
-extra seasoning:  
-thyme powder  
-cayenne pepper
+main seasoning:
+- seasoning cube
+- curry powder
+- [piperaceae] black pepper
+- salt
 
-seasoned meat:  
-ground beef  
-main seasoning
+extra seasoning:
+- thyme powder
+- [capsicum] cayenne pepper
 
-veggies:  
-diced carrots
+seasoned meat:
+- ground beef
+- main seasoning
 
-filling:  
-oil  
-diced onions  
-seasoned meat  
-veggies
+veggies:
+- [apiaceae] diced carrots
 
+filling:
+- oil
+- [allium] diced onions
+- seasoned meat
+- veggies
+
+method
+
+season:
+- combine ground beef with main seasoning
+
+fry:
+- fry the onions, carrots and seasoned meat in oil with extra seasoning
+
+target result:
+- browned beef with diced carrots
+- savory curry flavor with cayenne heat

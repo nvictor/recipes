@@ -1,45 +1,51 @@
-# garlic lemon butter lobster tails
+garlic lemon butter lobster tails
 
-needs:  
-lobster tails
+ingredients
 
-** remove legs, cut shell top in half, and expose meat **
+main seasoning:
+- [piperaceae] black pepper
+- [allium] onion powder
+- [allium] garlic powder
+- salt
 
-main seasoning:  
-[piperaceae] black pepper  
-[allium] onion powder  
-[allium] garlic powder  
-salt
+extra seasoning:
+- [salt, celery seed/salt, red pepper, black pepper, paprika] old bay
+- [salt, celery seed/salt, (mustard seed,) red pepper, black pepper, paprika, garlic powder] cajun seasoning
 
-extra seasoning:  
-[salt, celery seed/salt, red pepper, black pepper, paprika] old bay  
-[salt, celery seed/salt, (mustard seed,) red pepper, black pepper, paprika, garlic powder] cajun seasoning
+seasoned tails:
+- oil
+- lobster tails
+- main seasoning
+- extra seasoning
 
-seasoned tails:  
-oil  
-lobster tails  
-main seasoning  
-extra seasoning
+butter paste:
+- oil
+- unsalted butter
+- [allium] garlic paste
+- [apiaceae] fresh parsley
+- [citrus] lemon juice
+- grated parmesan cheese, optional
 
-bake:  
-180°C / 350°F / 10 - 15 min
+coated tails:
+- half-baked tails
+- butter paste
 
-butter paste:  
-oil  
-unsalted butter  
-[allium] garlic paste  
-[apiaceae] fresh parsley  
-[citrus] lemon juice  
-(grated parmesan cheese)
+garnish:
+- [apiaceae] fresh parsley
+- [citrus] sliced lemon
 
-coated tails:  
-half-baked tails  
-butter paste
+method
 
-bake:  
-180°C / 350°F / 10 min
+first bake:
+- remove legs, cut shell top in half, and expose meat
+- coat tails with oil and both seasonings
+- bake at 180°C | 350°F for 10–15 min
 
-garnish:  
-[apiaceae] fresh parsley  
-[citrus] sliced lemon
+second bake:
+- coat the partially baked tails with butter paste
+- bake at 180°C | 350°F for 10 min
+- garnish with parsley and sliced lemon
 
+target result:
+- exposed lobster meat coated in garlic butter
+- bright lemon and parsley finish

@@ -1,20 +1,30 @@
-# oven baked salmon
+oven baked salmon
 
-needs:  
-atlantic salmon cuts
+ingredients
 
-main seasoning:  
-[salt, celery seed/salt, (mustard seed,) red pepper, black pepper, paprika, garlic powder] cajun seasoning  
-[salt, celery seed/salt, red pepper, black pepper, paprika] old bay
+protein:
+- atlantic salmon cuts
 
-seasoned salmon:  
-salmon cuts  
-oil  
-main seasoning
+main seasoning:
+- [salt, celery seed/salt, (mustard seed,) red pepper, black pepper, paprika, garlic powder] cajun seasoning
+- [salt, celery seed/salt, red pepper, black pepper, paprika] old bay
 
-bake:  
-220°C / 425°F / 10 min
+seasoned salmon:
+- salmon cuts
+- oil
+- main seasoning
 
-broil:  
-5 min
+method
 
+season:
+- coat salmon with oil and main seasoning
+
+bake:
+- bake at 220°C | 425°F for 10 min
+
+broil:
+- broil for 5 min
+
+target result:
+- browned salmon surface
+- cajun and old bay spice crust

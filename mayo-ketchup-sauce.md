@@ -1,12 +1,22 @@
-# cocktail / mayo-ketchup sauce
+cocktail - mayo-ketchup sauce
 
-base:  
-mayo 2 tbsp  
-ketchup 2 tsbp
+ingredients
 
-spicy:  
-ground ghost/chili pepper ¼ tsp
+base:
+- mayo - 2 tbsp
+- ketchup - 2 tbsp
 
-oyster sauce 1 tsp  
-soy sauce 1 tsp
+seasoning:
+- [capsicum] ground ghost pepper | chili pepper - ¼ tsp
+- oyster sauce - 1 tsp
+- soy sauce - 1 tsp
 
+method
+
+sauce:
+- mix mayo and ketchup
+- stir in pepper, oyster sauce and soy sauce
+
+target result:
+- smooth pink sauce
+- salty, tangy flavor with chile heat

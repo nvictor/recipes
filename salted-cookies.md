@@ -1,13 +1,21 @@
-# salted cookies
+salted cookies
 
-100% — 120 g — 1 cup flour  
-10% — 12 g — 1 tbsp sugar  
-4.7% — 5.6 g — 1 tsp salt
+ingredients
 
-62.7% — 75.258 g — ⅓ cup — ⅔ stick softened butter
+dough:
+- flour - 1 cup, 120 g, 100%
+- sugar - 1 tbsp, 12 g, 10%
+- salt - 1 tsp, 5.6 g, 4.7%
+- softened butter - ⅔ stick, ⅓ cup, 75.258 g, 62.7%
 
-refrigerate 10 mins
+method
 
-bake:  
-180ºC / 350ºF / 20 - 25 mins
+chill:
+- refrigerate dough for 10 min
 
+bake:
+- bake at 180°C | 350°F for 20–25 min
+
+target result:
+- buttery crumb
+- salt balanced by light sweetness

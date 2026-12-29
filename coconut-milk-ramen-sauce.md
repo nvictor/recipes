@@ -1,30 +1,41 @@
-# coconut milk ramen sauce
+coconut milk ramen sauce
 
-needs:  
-seared sausage
+ingredients
 
-main seasoning:  
-[salt, celery seed/salt, red pepper, black pepper, paprika] old bay  
-shrimp seasoning  
-salt
+accompaniment:
+- seared sausage
 
-extra seasoning:  
-[glutamate + salt + garlic + cumin + turmeric + saffron] sazón con azafrán  
-tajín seasoning | lemon juice (3x tajín)  
-cajún seasoning
+main seasoning:
+- [salt, celery seed/salt, red pepper, black pepper, paprika] old bay
+- shrimp seasoning
+- salt
 
-dry herbs:  
-[apiaceae] dried parsley   
-[lamiaceae] dried thyme
+extra seasoning:
+- [glutamate + salt + garlic + cumin + turmeric + saffron] sazón con azafrán
+- tajín seasoning | lemon juice (3x tajín)
+- cajun seasoning
 
-sauce:  
-chili oil | oil  
-[allium] diced onions | onion paste  
-[allium] garlic paste  
-2 sticks unsalted butter  
-⅓ cup white wine  
-1 cup coconut milk  
-main seasoning  
-extra seasoning  
-dry herbs
+dry herbs:
+- [apiaceae] dried parsley
+- [lamiaceae] dried thyme
 
+sauce:
+- [capsicum] chili oil | oil
+- [allium] diced onions | onion paste
+- [allium] garlic paste
+- unsalted butter - 2 sticks
+- white wine - ⅓ cup
+- coconut milk - 1 cup
+- main seasoning
+- extra seasoning
+- dry herbs
+
+method
+
+sauce:
+- combine the sauce ingredients with the seasonings and dry herbs
+- pair with the seared sausage
+
+target result:
+- buttery coconut sauce with white wine acidity
+- herbal aroma and chile heat

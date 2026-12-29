@@ -1,16 +1,26 @@
-# oven baked jerk chicken
+oven baked jerk chicken
 
-dry seasoning:  
-jerk seasoning powder
+ingredients
 
-marinade:  
-jerk marinade (or store bought)
+dry seasoning:
+- jerk seasoning powder
 
-seasoned chicken:  
-chicken  
-dry seasoning  
-marinade
+marinade:
+- jerk marinade (or store bought)
 
-bake:  
-180°C / 350°F / 55 min
+seasoned chicken:
+- chicken
+- dry seasoning
+- marinade
 
+method
+
+season:
+- coat the chicken with dry seasoning and jerk marinade
+
+bake:
+- bake at 180°C | 350°F for 55 min
+
+target result:
+- browned chicken
+- pronounced jerk seasoning

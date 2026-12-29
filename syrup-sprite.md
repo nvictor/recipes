@@ -1,11 +1,19 @@
-# sprite syrup recipe
+sprite syrup recipe
 
-400 g sugar  
-300 ml water  
-zest of 3 lemons  
-zest of 2 limes  
-7.5 g citric acid
+ingredients
 
-tips:  
-makes about 500 ml
+syrup:
+- sugar - 400 g
+- water - 300 ml
+- lemon zest - 3 lemons
+- lime zest - 2 limes
+- citric acid - 7.5 g
 
+method
+
+syrup:
+- combine the syrup ingredients for about 500 ml
+
+target result:
+- sweet and tart syrup
+- fresh lemon and lime aroma

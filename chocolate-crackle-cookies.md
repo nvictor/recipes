@@ -1,21 +1,38 @@
-# chocolate crackle cookies
+chocolate crackle cookies
 
-1 egg —  
-1 tbsp of vanilla extract  
-**beat**  
-½ container oil/butter (100g) —  
-**beat**  
-1 container sugar (40g cane + 40g dark) —  
-**beat**  
-1½ to 2 containers flour (200g) —  
-½ tsp baking soda  
-½ tsp lemon juice  
-1 pinch of salt  
-**beat**  
-½ container frozen fruit (60g)  
-½ container chocolate (100g)  
-**beat and scoop onto baking sheet**
+ingredients
 
-bake:  
-180°C / 350°F / 10 - 15 mins
+base:
+- egg - 1
+- vanilla extract - 1 tbsp
+- oil | butter - ½ container, 100 g
+- sugar - 1 container, 40 g cane and 40 g dark
 
+dough:
+- base
+- flour - 1½–2 containers, 200 g
+- baking soda - ½ tsp
+- lemon juice - ½ tsp
+- salt - 1 pinch
+
+mix-ins:
+- frozen fruit - ½ container, 60 g
+- chocolate - ½ container, 100 g
+
+method
+
+base:
+- beat the egg and vanilla
+- beat in the oil or butter, then beat in the sugar
+
+dough:
+- beat in flour, baking soda, lemon juice and salt
+- beat in frozen fruit and chocolate
+- scoop onto a baking sheet
+
+bake:
+- bake at 180°C | 350°F for 10–15 min
+
+target result:
+- crackled tops
+- chocolate and fruit throughout

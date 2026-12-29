@@ -1,34 +1,49 @@
-# salad: macédoine - potato salad
+salad: macédoine - potato salad
 
-proteins:  
-eggs  
-bacon
+ingredients
 
-main seasoning:  
-[piperaceae] black pepper  
-salt
+proteins:
+- eggs
+- bacon
 
-cooked veggies:  
-cooked diced potatoes  
-[apiaceae] cooked diced carrots  
-diced celery
+main seasoning:
+- [piperaceae] black pepper
+- salt
 
-**tip: keep cooked veggies in ice cold water to stop cooking process**
+cooked veggies:
+- cooked diced potatoes
+- [apiaceae] cooked diced carrots
+- [apiaceae] diced celery
 
-hard boiled eggs:  
-eggs  
-water
+hard boiled eggs:
+- eggs
+- water
 
-dressing:  
-mayonnaise  
-main seasoning
+dressing:
+- mayonnaise
+- main seasoning
 
-salad:  
-cooked veggies  
-hard boiled eggs  
-chopped fried bacon  
-dressing
+salad:
+- cooked veggies
+- hard boiled eggs
+- chopped fried bacon
+- dressing
 
-garnish:  
-fresh chives
+garnish:
+- [allium] fresh chives
 
+method
+
+preparation:
+- chill cooked vegetables in ice water to stop cooking
+- hard-boil the eggs
+- fry and chop the bacon
+
+salad:
+- mix mayonnaise with main seasoning
+- combine vegetables, eggs, bacon and dressing
+- garnish with chives
+
+target result:
+- creamy diced vegetables
+- salty bacon with fresh chives

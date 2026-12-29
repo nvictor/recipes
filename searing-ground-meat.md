@@ -1,22 +1,32 @@
-# searing: ground meat
+seared ground meat
 
-proteins:  
-ground meat (beef | turkey)
+ingredients
 
-main seasoning:  
-seasoning cube  
-salt
+proteins:
+- ground meat (beef | turkey)
 
-extra seasoning:  
-[capsicum] chili powder | cayenne pepper  
-[capsicum] paprika  
-[apiaceae] cumin  
-[lamiaceae] oregano  
-[glutamate + salt + garlic + cumin + turmeric + saffron] sazón con azafrán
+main seasoning:
+- seasoning cube
+- salt
 
-searing:  
-ground meat  
-diced onions  
-main seasoning  
-extra seasoning
+extra seasoning:
+- [capsicum] chili powder | cayenne pepper
+- [capsicum] paprika
+- [apiaceae] cumin
+- [lamiaceae] oregano
+- [glutamate + salt + garlic + cumin + turmeric + saffron] sazón con azafrán
 
+searing:
+- ground meat
+- [allium] diced onions
+- main seasoning
+- extra seasoning
+
+method
+
+sear:
+- sear ground meat with diced onions and both seasonings
+
+target result:
+- browned meat with onion
+- savory cumin and chile flavor

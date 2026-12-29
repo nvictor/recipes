@@ -1,21 +1,32 @@
-# TBD - rice cake - ablo - abolo
+rice cake - ablo - abolo (tbd)
 
-60gr de semoule (fine ou epaisse)
+ingredients
 
-2cac de levure boulangere sèche +1 cac de sucre (mélanger levure,eau tiède avec 1cac de sucre)
+levure:
+- levure boulangère sèche - 2 cac
+- sucre - 1 cac
+- eau tiède - 1 tasse
 
-100 gr de fecule de mais ou maizena
+mélange:
+- semoule fine | épaisse - 60 g
+- farine de riz - 200 g
 
-100gr de sucre
+pâte:
+- mélange - 260 g, soit 88 g par ½ tasse
+- fécule de maïs | maïzena - 100 g
+- sucre - 100 g
+- sel - 1 cac
+- eau pour la bouillie - 2 tasses, soit environ 630 ml pour les 3 tasses au total
+- levure
 
-1cac de sel
+method
 
-200gr de farine de riz
-3 tasses d'eau dont 2 tasses pour votre bouillie et 1 tasse d'eau tiede pour votre levure
-3 tasses d'eau =environ 630ml
+levure:
+- mélanger la levure avec l’eau tiède et 1 cac de sucre
 
- melange farine de riz et semoule =260gr
+cuisson:
+- cuire à la vapeur pendant 20 min
 
-1/2 tasse de melange farine de riz et semoule = 88gr
-
-vapeur 20 min
+target result:
+- mie souple et légère
+- saveur douce de riz et de semoule

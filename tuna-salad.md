@@ -1,19 +1,27 @@
-# salad: tuna salad
+salad: tuna salad
 
-proteins:  
-tuna
+ingredients
 
-main seasoning:  
-[piperaceae] black pepper  
-salt
+main seasoning:
+- [piperaceae] black pepper
+- salt
 
-dressing:  
-oil  
-mayonnaise
+dressing:
+- oil
+- mayonnaise
 
-salad:  
-canned tuna  
-canned corn  
-dressing  
-main seasoning
+salad:
+- canned tuna
+- canned corn
+- dressing
+- main seasoning
 
+method
+
+salad:
+- mix oil with mayonnaise
+- combine canned tuna and corn with dressing and main seasoning
+
+target result:
+- creamy tuna flakes
+- sweet corn and black pepper

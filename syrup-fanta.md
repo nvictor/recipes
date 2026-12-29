@@ -1,11 +1,21 @@
-# fanta syrup recipe
+fanta syrup recipe
 
-400 g sugar  
-zest of 3 oranges  
-juice of 3 oranges  
-juice of 2 tangerines  
-7.5 g citric acid
+ingredients
 
-tips:  
-top up with water or adjust by drinking until you have 300 ml juice total
+syrup:
+- sugar - 400 g
+- orange zest - 3 oranges
+- orange juice - 3 oranges
+- tangerine juice - 2 tangerines
+- citric acid - 7.5 g
+- water, if needed
 
+method
+
+syrup:
+- adjust the juice to 300 ml by adding water or drinking the excess
+- combine with zest, sugar and citric acid
+
+target result:
+- sweet orange syrup
+- bright tangerine acidity

@@ -1,39 +1,46 @@
-# pizza dough - vito iacopelli
+pizza dough - vito iacopelli
 
-[1000ml == 10 pizza balls]
+ingredients
 
-[1h room temperature + 24 h fridge] fermented poolish:  
-100% — 300 g flour  
-1.7% — 5 g dry yeast  
-1.7% — 5 g honey  
-100% — 300 ml lukewarm water
+poolish:
+- flour - 300 g, 100%
+- dry yeast - 5 g, 1.7%
+- honey - 5 g, 1.7%
+- lukewarm water - 300 ml, 100%
 
-dough:  
-poolish  
-100% — 1250 g flour  
-56% — 700 ml water  
-3.2% — 40 g salt
+dough:
+- poolish
+- flour - 1250 g, 100%
+- water - 700 ml, 56%
+- salt - 40 g, 3.2%
 
-[1h first rest | dough]
+tomato sauce:
+- [solanum] crushed canned tomato
+- olive oil
+- salt
+- [lamiaceae] fresh basil
 
-[1h preheat | max temperature]  
-oven stone
+toppings:
+- fresh mozzarella
+- parmesan
 
-[2h second rest | dough balls]
+method
 
-tomato sauce:  
-[solanum] crushed canned tomato  
-olive oil  
-salt  
-[lamiaceae] fresh basil
+poolish:
+- combine flour, yeast, honey and lukewarm water
+- ferment for 1 hr at room temperature, then 24 hr in the fridge
 
-toppings:  
-fresh mozzarella  
-parmesan
+dough:
+- mix poolish with flour, water and salt
+- rest for 1 hr
+- form 10 dough balls per 1000 ml of water
+- rest the balls for 2 hr
 
-[first bake]  
-tomato sauce
+bake:
+- preheat the oven stone at maximum temperature for 1 hr
+- bake first with tomato sauce
+- add the toppings and bake again
 
-[second bake]  
-toppings
-
+target result:
+- airy fermented crust
+- tomato and basil under melted cheeses

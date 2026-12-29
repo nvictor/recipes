@@ -1,6 +1,17 @@
-# cocktail – vodka martini
+cocktail - vodka martini
 
-vodka  
-vermouth  
-bitters
+ingredients
 
+cocktail:
+- vodka
+- vermouth
+- bitters
+
+method
+
+mix:
+- combine vodka, vermouth and bitters
+
+target result:
+- clean vodka base
+- subtle herbal bitterness

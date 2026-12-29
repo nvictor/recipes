@@ -1,21 +1,27 @@
-# madeleines
+madeleines
 
-100% — 150 g — 1¼ cup flour  
-100% — 150 g ~ 144 g ~ ¾ cup sugar
+ingredients
 
-10% — 15 g ~ 2 packets vanilla sugar
+batter:
+- flour - 1¼ cups, 150 g, 100%
+- sugar - 150 g, ~ 144 g, ~ ¾ cup, 100%
+- vanilla sugar - 15 g, ~ 2 packets, 10%
+- melted butter - 120 g, ~ 113 g, ~ 1 stick, 80%
+- medium eggs - 2, ~ 120 g, 80%
 
-80% — 120 g ~ 113 g ~ 1 stick melted butter  
-80% — 120 g ~ 2 medium eggs
+substitute:
+- vanilla extract - 2 tsp, in place of vanilla sugar
 
-bake:  
-180ºC / 350ºF / 20 - 25 mins
+method
 
-substitutes:  
-2 tsp vanilla extract for vanilla sugar
+batter:
+- beat eggs with sugar and vanilla sugar or vanilla extract until foamy
+- add flour
+- add melted butter
 
-tips:  
-beat eggs and sugar until foamy  
-add flour  
-add melted butter
+bake:
+- bake at 180°C | 350°F for 20–25 min
 
+target result:
+- light, tender crumb
+- butter and vanilla aroma

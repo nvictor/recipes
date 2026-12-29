@@ -1,6 +1,17 @@
-# cocktail – manhattan
+cocktail - manhattan
 
-whiskey  
-vermouth  
-bitters
+ingredients
 
+cocktail:
+- whiskey
+- vermouth
+- bitters
+
+method
+
+mix:
+- combine whiskey, vermouth and bitters
+
+target result:
+- whiskey-forward flavor
+- herbal finish with a hint of bitterness

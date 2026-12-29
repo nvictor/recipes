@@ -1,15 +1,23 @@
-# dressing: classic vinaigrette
+dressing: classic vinaigrette
 
-¼ cup white wine vinegar  
-2 tbs dijon mustard
+ingredients
 
-**mix well**
+dressing:
+- white wine vinegar - ¼ cup
+- dijon mustard - 2 tbsp
+- extra-virgin olive oil - ¾ cup
 
-¾ cup extra-virgin olive oil
+seasoning:
+- salt
+- [piperaceae] cracked black pepper
 
-** until creamy consistency**
+method
 
-seasoning:  
-salt  
-cracked black pepper
+dressing:
+- mix vinegar and mustard
+- blend in olive oil until creamy
+- season with salt and pepper
 
+target result:
+- smooth emulsion
+- tangy mustard and wine vinegar flavor

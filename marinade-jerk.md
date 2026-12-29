@@ -1,30 +1,39 @@
-# marinade: jerk
+marinade: jerk
 
-[spicy]:  
-[piperaceae] black pepper  
-[zingiberaceae] ginger paste  
-[myrtaceae] ground pimento seeds  
-[capsicum] scotch bonnet pepper
+ingredients
 
-[sweet]:  
-[allium] scallions  
-[allium] diced onions  
-[allium] garlic paste  
-[myristicaceae] ground nutmeg  
-sugar
+spicy:
+- [piperaceae] black pepper
+- [zingiberaceae] ginger paste
+- [myrtaceae] ground pimento seeds
+- [capsicum] scotch bonnet pepper
 
-[sour]:  
-[citrus] lemon juice  
-white vinegar
+sweet:
+- [allium] scallions
+- [allium] diced onions
+- [allium] garlic paste
+- [myristicaceae] ground nutmeg
+- sugar
 
-\[salty]:  
-salt
+sour:
+- [citrus] lemon juice
+- white vinegar
 
-[aromatic]:  
-[lamiaceae] thyme
+salty:
+- salt
 
-\[binding]:  
-oil
+aromatic:
+- [lamiaceae] thyme
 
-browning
+binding:
+- oil
+- browning
 
+method
+
+marinade:
+- combine the spices, aromatics and sugar with lemon juice, vinegar, salt, oil and browning
+
+target result:
+- dark marinade with thyme and pimento aroma
+- scotch bonnet heat balanced by sugar and acidity

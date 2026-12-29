@@ -1,45 +1,63 @@
-# creamy cajun shrimp and sausage alfredo
+creamy cajun shrimp and sausage alfredo
 
-proteins:  
-shrimps (jumbo)  
-sausage (andouille)
+ingredients
 
-main seasoning:  
-[salt, celery seed/salt, (mustard seed,) red pepper, black pepper, paprika, garlic powder] cajun seasoning  
-[salt, celery seed/salt, red pepper, black pepper, paprika] old bay  
-salt
+proteins:
+- shrimp (jumbo)
+- sausage (andouille)
 
-extra seasoning:  
-seasoning cube  
-[capsicum] paprika
+main seasoning:
+- [salt, celery seed/salt, (mustard seed,) red pepper, black pepper, paprika, garlic powder] cajun seasoning
+- [salt, celery seed/salt, red pepper, black pepper, paprika] old bay
+- salt
 
-seasoned shrimps:  
-oil  
-shrimps  
-main seasoning  
-extra seasoning
+extra seasoning:
+- seasoning cube
+- [capsicum] paprika
 
-seared meat:  
-oil  
-sausage  
-seasoned shrimps
+seasoned shrimp:
+- oil
+- shrimp
+- main seasoning
+- extra seasoning
 
-pasta al dente:  
-water  
-oil  
-pasta
+seared meat:
+- oil
+- sausage
+- seasoned shrimp
 
-alfredo:  
-butter  
-heavy cream  
-[allium] minced garlic  
-parmesan cheese  
-seared meat  
-main seasoning  
-extra seasoning  
-pasta al dente  
-seared meat
+pasta al dente:
+- water
+- oil
+- pasta
 
-garnish:  
-[apiaceae] chopped parsley
+alfredo:
+- butter
+- heavy cream
+- [allium] minced garlic
+- parmesan cheese
+- seared meat
+- main seasoning
+- extra seasoning
+- pasta al dente
 
+garnish:
+- [apiaceae] chopped parsley
+
+method
+
+sear:
+- coat shrimp with oil and both seasonings
+- sear sausage and seasoned shrimp in oil
+
+pasta:
+- cook the pasta al dente in water with oil
+
+alfredo:
+- combine butter, cream, garlic, parmesan and seasonings
+- toss with pasta and seared meat
+- garnish with parsley
+
+target result:
+- creamy sauce clinging to firm pasta
+- spiced shrimp and browned andouille

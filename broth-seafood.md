@@ -1,25 +1,29 @@
-# broth: seafood
+broth: seafood
 
-main seasoning:  
-seasoning cube  
-salt
+ingredients
 
-extra seasoning:  
-fish powder  
-shrimp powder
+main seasoning:
+- seasoning cube
+- salt
 
-broth:  
-seafood (fish | shrimps | prawns | crabs)  
-[zingiberaceae] ginger paste  
-main seasoning  
-extra seasoning  
-salted fish | fermented fish | fish sauce | wocestershire sauce  
-water
+extra seasoning:
+- fish powder
+- shrimp powder
 
-meat water ratio:  
-1 part meat  
-¾ part water
+broth:
+- seafood (fish | shrimp | prawns | crabs)
+- [zingiberaceae] ginger paste
+- main seasoning
+- extra seasoning
+- salted fish | fermented fish | fish sauce | worcestershire sauce
+- water
 
-cooking time:  
-5 min (or less)
+method
 
+broth:
+- use 1 part seafood to ¾ part water
+- cook for 5 min or less
+
+target result:
+- briny seafood flavor
+- ginger aroma

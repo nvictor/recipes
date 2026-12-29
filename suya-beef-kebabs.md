@@ -1,25 +1,36 @@
-# suya beef kebabs - beef kabobs - brochettes de boeuf au suya
+suya beef kebabs - beef kabobs - brochettes de boeuf au suya
 
-main seasoning:  
-[allium] onion powder  
-[allium] garlic powder  
-seasoning cube  
-salt
+ingredients
 
-seasoned beef:  
-sliced beef  
-main seasoning  
-oil
+main seasoning:
+- [allium] onion powder
+- [allium] garlic powder
+- seasoning cube
+- salt
 
-*marinate for 1h to 2h*
+seasoned beef:
+- sliced beef
+- main seasoning
+- oil
 
-beef suya:  
-seasoned beef *on skewers*  
-suya seasoning
+beef suya:
+- seasoned beef on skewers
+- suya seasoning
 
-on low broil:  
-12 min on each side
+garnish:
+- [allium] sliced onions
 
-garnish:  
-[allium] sliced onions
+method
 
+season:
+- combine sliced beef with oil and main seasoning
+- marinate for 1–2 hr
+
+broil:
+- thread beef onto skewers and coat with suya seasoning
+- broil on low for 12 min per side
+- garnish with sliced onions
+
+target result:
+- browned, spice-coated beef
+- sharp fresh onion contrast

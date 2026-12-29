@@ -1,14 +1,25 @@
-# atchonmon / petit cailloux / fried dough
+atchonmon - petit cailloux - fried dough
 
-100% — 240 g — 2 cup flour  
-20% — 48 g — 4 tbsp sugar   
-0.6% — 1.4 g — ¼ tsp salt  
-0.5% — 1.2 g — ¼ tsp baking powder   
-0.5% — 1.2 g — ¼ tsp baking soda
+ingredients
 
-50% — 120 ml water  
-6% — 14 g — 1 tbsp softened butter  
-drops of vanilla extract
+dough:
+- flour - 2 cups, 240 g, 100%
+- sugar - 4 tbsp, 48 g, 20%
+- salt - ¼ tsp, 1.4 g, 0.6%
+- baking powder - ¼ tsp, 1.2 g, 0.5%
+- baking soda - ¼ tsp, 1.2 g, 0.5%
+- water - 120 ml, 50%
+- softened butter - 1 tbsp, 14 g, 6%
+- vanilla extract - a few drops
 
-oil for frying
+frying:
+- oil
 
+method
+
+fry:
+- fry the dough in oil
+
+target result:
+- crisp pieces
+- light vanilla sweetness

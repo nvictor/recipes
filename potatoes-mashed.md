@@ -1,17 +1,33 @@
-# mashed potatoes
+mashed potatoes
 
-boiled potatoes:  
-potatoes  
-water  
-salt
+ingredients
 
-flavored cream:  
-milk - heavy cream - butter (1 - ½ - ⅓)  
-(idea: garlic infused oil + butter?)  
-aromatics
+boiled potatoes:
+- potatoes
+- water
+- salt
 
-mashed potatoes:  
-boiled potatoes  
-flavored cream  
-aromatics
+flavored cream:
+- milk - 1 part
+- heavy cream - ½ part
+- butter - ⅓ part
+- [allium] garlic-infused oil with butter, optional idea
+- aromatics
 
+mashed potatoes:
+- boiled potatoes
+- flavored cream
+- aromatics
+
+method
+
+potatoes:
+- boil potatoes in salted water
+
+mash:
+- combine milk, cream, butter and aromatics
+- mash potatoes with the flavored cream
+
+target result:
+- soft creamy mash
+- buttery flavor with aromatic notes

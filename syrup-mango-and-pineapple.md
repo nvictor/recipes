@@ -1,12 +1,23 @@
-# syrup: mango & pineapple
+syrup: mango & pineapple
 
-2 cup diced pineapples  
-2 cup diced mangoes  
-2 cup sugar  
-2 cup water  
-few drops yellow food color (optional)
+ingredients
 
-** mash with immersion blender **
+fruit:
+- diced pineapples - 2 cups
+- diced mangoes - 2 cups
 
-** strain and store **
+syrup:
+- sugar - 2 cups
+- water - 2 cups
+- yellow food coloring - a few drops, optional
 
+method
+
+syrup:
+- combine fruit with syrup ingredients
+- mash with immersion blender
+- strain and store
+
+target result:
+- strained golden syrup
+- sweet mango and tart pineapple

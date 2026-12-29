@@ -1,32 +1,46 @@
-# walking tacos
+walking tacos
 
-proteins:  
-ground meat (pork | beef)
+ingredients
 
-main seasoning:  
-taco seasoning  
-salt
+proteins:
+- ground meat (pork | beef)
 
-taco stew:  
-ground meat  
-[allium] diced green onions  
-[solanum] canned diced tomatoes  
-[capsicum] canned diced green chilies  
-main seasoning
+main seasoning:
+- taco seasoning
+- salt
 
-toppings:  
-chopped lettuce  
-chopped tomatoes  
-shredded cheese  
-sour cream
+taco stew:
+- ground meat
+- [allium] diced green onions
+- [solanum] canned diced tomatoes
+- [capsicum] canned diced green chilies
+- main seasoning
 
-taco bags:  
-corn chips  
-doritos  
-hot cheetos
+toppings:
+- chopped lettuce
+- [solanum] chopped tomatoes
+- shredded cheese
+- sour cream
 
-walking tacos:  
-taco bags  
-taco stew  
-toppings
+taco bags:
+- corn chips
+- doritos
+- hot cheetos
 
+walking tacos:
+- taco bags
+- taco stew
+- toppings
+
+method
+
+taco stew:
+- cook ground meat with green onions, tomatoes, green chilies and main seasoning
+
+assemble:
+- add taco stew to the chip bags
+- finish with lettuce, tomatoes, shredded cheese and sour cream
+
+target result:
+- crunchy chips with savory meat stew
+- cool sour cream and fresh vegetables

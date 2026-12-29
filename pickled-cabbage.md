@@ -1,11 +1,24 @@
-# pickled cabbage
+pickled cabbage
 
-shredded cabbage, carrots mix  
-1 part water  
-1 part vinegar  
-sugar  
-salt  
-oil
+ingredients
 
-*bring water-vinegar mixture to boil*
+vegetables:
+- shredded cabbage
+- [apiaceae] shredded carrots
 
+pickling liquid:
+- water - 1 part
+- vinegar - 1 part
+- sugar
+- salt
+- oil
+
+method
+
+pickle:
+- bring water and vinegar to a boil
+- combine with sugar, salt, oil and shredded vegetables
+
+target result:
+- tangy cabbage and carrots
+- balanced sweetness and salt

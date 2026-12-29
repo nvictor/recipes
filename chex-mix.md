@@ -1,31 +1,40 @@
-# chex mix
+chex mix
 
-cereals:  
-wheat chex  
-corn chex  
-rice chex
+ingredients
 
-chips:  
-pretzels  
-bagel chips
+cereals:
+- wheat chex
+- corn chex
+- rice chex
 
-seasoning mix:  
-onion powder  
-garlic powder  
-seasoned salt
+chips:
+- pretzels
+- bagel chips
 
-seasoned butter:  
-seasoning mix  
-melted butter
+seasoning mix:
+- [allium] onion powder
+- [allium] garlic powder
+- seasoned salt
 
-chex mix:  
-cereals  
-chips  
-seasoned butter
+seasoned butter:
+- seasoning mix
+- melted butter
 
-bake:  
-150ºC / 300ºF / 35 - 40 mins
+chex mix:
+- cereals
+- chips
+- seasoned butter
 
-tips:  
-stir occasionally
+method
 
+assemble:
+- mix seasoning mix into melted butter
+- coat the cereals and chips with seasoned butter
+
+bake:
+- bake at 150°C | 300°F for 35–40 min
+- stir occasionally
+
+target result:
+- crisp cereal and chips
+- even coating of garlic and onion butter

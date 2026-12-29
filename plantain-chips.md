@@ -1,16 +1,26 @@
-# ripped plantain chips / plantains frits
+ripe plantain chips - plantains frits
 
-plantain
+ingredients
 
-water  
-salt
+plantains:
+- plantain
+- water
+- salt
 
-onion  
-cardamom seeds  
-oil
+infused oil:
+- [allium] onion
+- cardamom seeds
+- oil
 
-tips:  
-infuse oil with onion and cardamom seeds  
-grate plantains and soak in salted water for 5 mins  
-fry in infused oil
+method
 
+oil:
+- infuse oil with onion and cardamom seeds
+
+fry:
+- grate plantains and soak in salted water for 5 min
+- fry in infused oil
+
+target result:
+- crisp plantain chips
+- onion and cardamom aroma

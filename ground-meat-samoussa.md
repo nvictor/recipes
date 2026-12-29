@@ -1,44 +1,61 @@
-# ground meat samoussa
+ground meat samoussa
 
-dough:  
-500 g flour  
-300 ml / 300 g water  
-5 g salt
+ingredients
 
-proteins:  
-ground beef / ground pork / etc
+dough:
+- flour - 500 g
+- water - 300 ml, 300 g
+- salt - 5 g
 
-wet blend:  
-garlic  
-ginger
+proteins:
+- ground beef | ground pork | other ground meat
 
-dry blend:  
-5 spices blend  
-chilli powder
+wet blend:
+- [allium] garlic
+- [zingiberaceae] ginger
 
-veggies:  
-carrots
+dry blend:
+- 5-spice blend | other spice blend
+- [capsicum] chili powder
 
-filling:  
-oil  
-onion  
-wet blend  
-dry blend  
-veggies  
-bay leaves
+veggies:
+- [apiaceae] carrots
 
-seasoning:  
-salt
+filling:
+- oil
+- [allium] onion
+- ground meat
+- wet blend
+- dry blend
+- veggies
+- bay leaves
 
-garnish:  
-parley
+seasoning:
+- salt
 
-tips:  
-deep fry on medium heat  
-could use other spices blend  
-rest dough balls  
-roll balls into layers of circle shaped dough brushed with oil  
-cook rolled circle shaped dough and cut in half  
-when filling samosas use flour water mix as glue  
-deep fry unused dough
+garnish:
+- [apiaceae] parsley
 
+sealing:
+- flour
+- water
+
+method
+
+wrappers:
+- rest dough balls
+- roll into circles and layer with oil brushed between them
+- cook the rounds and cut in half
+
+filling:
+- combine ground meat with the filling ingredients and salt
+- fill the wrappers and seal with a paste of flour and water
+
+fry:
+- deep-fry over medium heat
+- deep-fry unused dough
+- garnish the samoussas with parsley
+
+target result:
+- crisp wrappers
+- spiced meat and carrot filling

@@ -1,26 +1,36 @@
-# oven baked chicken thighs
+oven baked chicken thighs
 
-main seasoning:  
-[piperaceae] black pepper  
-*favorite* seasoning   
-salt
+ingredients
 
-extra seasoning:  
-[allium] onion powder  
-[allium] garlic powder  
-[capsicum] paprika
+main seasoning:
+- [piperaceae] black pepper
+- favorite seasoning
+- salt
 
-dry herbs:  
-[lamiaceae] thyme  
-[apiaceae] parsley
+extra seasoning:
+- [allium] onion powder
+- [allium] garlic powder
+- [capsicum] paprika
 
-seasoned thighs:  
-oil  
-chicken thighs  
-main seasoning  
-extra seasoning  
-dry herbs
+dry herbs:
+- [lamiaceae] thyme
+- [apiaceae] parsley
 
-bake uncovered:  
-180°C / 350°F / 55 min
+seasoned thighs:
+- oil
+- chicken thighs
+- main seasoning
+- extra seasoning
+- dry herbs
 
+method
+
+season:
+- coat the thighs with oil, both seasonings and dry herbs
+
+bake:
+- bake uncovered at 180°C | 350°F for 55 min
+
+target result:
+- browned chicken thighs
+- thyme, garlic and paprika aroma

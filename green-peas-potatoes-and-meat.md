@@ -1,30 +1,40 @@
-# green peas, potatoes and meat
+green peas, potatoes and meat
 
-needs:  
-broth: meat  
-base: tomato
+ingredients
 
-seared meat:  
-oil  
-cooked meat
+seared meat:
+- oil
+- cooked meat
 
-seared potatoes:  
-oil  
-[solanum] potatoes
+seared potatoes:
+- oil
+- [solanum] potatoes
 
-veggies:  
-peas  
-[apiaceae] carrots
+veggies:
+- peas
+- [apiaceae] carrots
 
-stew:  
-base: tomato  
-broth: meat  
-seared meat  
-seared potatoes  
-veggies  
-main seasoning  
-extra seasoning
+stew:
+- tomato base
+- meat broth
+- seared meat
+- seared potatoes
+- veggies
+- main seasoning
+- extra seasoning
 
-garnish:  
-[allium] sliced onions
+garnish:
+- [allium] sliced onions
 
+method
+
+sear:
+- sear cooked meat and potatoes in oil
+
+stew:
+- combine with tomato base, meat broth, peas, carrots and both seasonings
+- garnish with sliced onions
+
+target result:
+- browned meat and potatoes
+- peas and carrots in a savory tomato sauce
