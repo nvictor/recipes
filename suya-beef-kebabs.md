@@ -1,4 +1,4 @@
-suya beef kebabs - beef kabobs - brochettes de boeuf au suya
+recipe: suya beef kebabs - beef kabobs - brochettes de boeuf au suya
 
 ingredients
 

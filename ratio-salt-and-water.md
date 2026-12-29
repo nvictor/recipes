@@ -1,8 +1,12 @@
-# ratio: salt and water
+ratio: salt and water
 
-1 cup water - ½ tsp salt  
-2 cup water - 1 tsp salt  
-4 cup water - 1 quart - 2 tsp salt  
-8 cup water - 2 quart - 1 tbsp salt  
-16 cup water - 4 quart - 2 tbsp salt
+proportions:
+- water - 1 cup
+- salt - ⅜ tsp
 
+salt by water volume:
+- 1 cup - ⅜ tsp
+- 2 cups - ¾ tsp
+- 4 cups (1 quart) - 1½ tsp
+- 8 cups (2 quarts) - 3 tsp (1 tbsp)
+- 16 cups (4 quarts) - 6 tsp (2 tbsp)

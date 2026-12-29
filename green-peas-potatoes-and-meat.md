@@ -1,4 +1,4 @@
-green peas, potatoes and meat
+recipe: green peas, potatoes and meat
 
 ingredients
 

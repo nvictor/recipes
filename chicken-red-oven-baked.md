@@ -1,4 +1,4 @@
-oven baked red chicken
+recipe: oven baked red chicken
 
 ingredients
 

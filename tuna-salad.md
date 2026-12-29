@@ -1,4 +1,4 @@
-salad: tuna salad
+recipe: salad: tuna salad
 
 ingredients
 

@@ -1,4 +1,4 @@
-meat groundnut stew - peanut stew - sauce d'arachide - mafé
+recipe: meat groundnut stew - peanut stew - sauce d'arachide - mafé
 
 ingredients
 

@@ -1,4 +1,4 @@
-seared ground meat
+recipe: seared ground meat
 
 ingredients
 

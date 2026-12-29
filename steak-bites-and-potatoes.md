@@ -1,4 +1,4 @@
-steak bites and potatoes
+recipe: steak bites and potatoes
 
 ingredients
 

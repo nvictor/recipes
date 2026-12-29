@@ -1,4 +1,4 @@
-cocktail - vodka martini
+recipe: cocktail - vodka martini
 
 ingredients
 

@@ -1,4 +1,4 @@
-lemon pepper for wings
+recipe: lemon pepper for wings
 
 ingredients
 

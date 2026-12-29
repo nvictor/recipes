@@ -1,4 +1,4 @@
-rice and peas - waakye - ayimolou
+recipe: rice and peas - waakye - ayimolou
 
 ingredients
 

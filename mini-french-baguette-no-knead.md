@@ -1,4 +1,4 @@
-mini french baguette (no knead)
+recipe: mini french baguette (no knead)
 
 ingredients
 

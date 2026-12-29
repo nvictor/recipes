@@ -1,4 +1,4 @@
-cocktail - jager martini
+recipe: cocktail - jager martini
 
 ingredients
 

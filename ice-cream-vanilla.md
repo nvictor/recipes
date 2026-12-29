@@ -1,4 +1,4 @@
-vanilla ice cream
+recipe: vanilla ice cream
 
 ingredients
 

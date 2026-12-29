@@ -1,4 +1,4 @@
-coconut rice
+recipe: coconut rice
 
 ingredients
 

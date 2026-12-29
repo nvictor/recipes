@@ -1,4 +1,4 @@
-pizza topping - basic
+recipe: pizza topping - basic
 
 ingredients
 

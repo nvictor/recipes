@@ -1,4 +1,4 @@
-garlic butter egg noodles
+recipe: garlic butter egg noodles
 
 ingredients
 

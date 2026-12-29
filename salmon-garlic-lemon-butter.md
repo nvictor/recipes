@@ -1,4 +1,4 @@
-garlic lemon butter salmon
+recipe: garlic lemon butter salmon
 
 ingredients
 

@@ -1,6 +1,7 @@
-# timing: boiled potatoes
+timing: boiled potatoes
 
-medium high heat
+heat:
+- medium-high
 
-10 min - 15 min
-
+boiling:
+- time - 10–15 min

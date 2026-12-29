@@ -1,8 +1,9 @@
-# ratio: black eyed peas (soaked)
+ratio: black eyed peas (soaked)
 
-1 part black eyed peas  
-3 parts water  
-25 min
+proportions:
+- soaked black-eyed peas - 1 part
+- water - 3 parts
 
-** medium heat once brought to boil **
-
+cooking:
+- time - 25 min
+- heat - medium after bringing to a boil

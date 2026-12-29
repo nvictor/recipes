@@ -1,4 +1,4 @@
-nutella cookies
+recipe: nutella cookies
 
 ingredients
 

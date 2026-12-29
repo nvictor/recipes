@@ -1,4 +1,4 @@
-shito
+recipe: shito
 
 ingredients
 

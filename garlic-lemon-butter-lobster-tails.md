@@ -1,4 +1,4 @@
-garlic lemon butter lobster tails
+recipe: garlic lemon butter lobster tails
 
 ingredients
 

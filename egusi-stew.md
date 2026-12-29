@@ -1,4 +1,4 @@
-egusi stew - melon seed stew - sauce de graines de courge
+recipe: egusi stew - melon seed stew - sauce de graines de courge
 
 ingredients
 

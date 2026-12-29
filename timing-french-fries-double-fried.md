@@ -1,10 +1,15 @@
-# timing: double fried french fries
+timing: double fried french fries
 
-medium high heat
+heat:
+- medium-high
 
-first fry (blanching): 10 min / 325°F (165°C)
+first fry (blanching):
+- temperature - 165°C | 325°F
+- time - 10 min
 
-second fry (crisping): 4 min / 375°F (190°C)
+second fry (crisping):
+- temperature - 190°C | 375°F
+- time - 4 min
 
-** use onions to gauge heat **
-
+tips:
+- use onions to gauge heat

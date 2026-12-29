@@ -1,4 +1,4 @@
-oven baked fish
+recipe: oven baked fish
 
 ingredients
 

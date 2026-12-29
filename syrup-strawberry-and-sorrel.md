@@ -1,4 +1,4 @@
-syrup: strawberry & sorrel
+recipe: syrup: strawberry & sorrel
 
 ingredients
 

@@ -1,4 +1,4 @@
-southern green beans
+recipe: southern green beans
 
 ingredients
 

@@ -1,4 +1,4 @@
-bacon and cheese mini quiches - mini-quiches lardons fromage
+recipe: bacon and cheese mini quiches - mini-quiches lardons fromage
 
 ingredients
 

@@ -1,4 +1,4 @@
-jamaican curry goat
+recipe: jamaican curry goat
 
 ingredients
 

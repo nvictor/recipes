@@ -1,4 +1,4 @@
-marinade: yassa
+recipe: marinade: yassa
 
 ingredients
 

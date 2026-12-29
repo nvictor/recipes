@@ -1,4 +1,4 @@
-marinade: steak
+recipe: marinade: steak
 
 ingredients
 

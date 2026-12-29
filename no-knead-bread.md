@@ -1,4 +1,4 @@
-no knead bread
+recipe: no knead bread
 
 ingredients
 

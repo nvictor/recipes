@@ -1,4 +1,4 @@
-curry pepper soup
+recipe: curry pepper soup
 
 ingredients
 

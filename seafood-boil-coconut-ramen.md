@@ -1,4 +1,4 @@
-seafood boil + coconut ramen
+recipe: seafood boil + coconut ramen
 
 ingredients
 

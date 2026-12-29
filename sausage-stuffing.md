@@ -1,4 +1,4 @@
-sausage stuffing
+recipe: sausage stuffing
 
 ingredients
 

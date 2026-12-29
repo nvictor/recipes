@@ -1,4 +1,4 @@
-salad: potato salad
+recipe: salad: potato salad
 
 ingredients
 

@@ -1,4 +1,4 @@
-salad: togolese pasta salad
+recipe: salad: togolese pasta salad
 
 ingredients
 

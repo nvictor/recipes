@@ -1,4 +1,4 @@
-okra stew - okro stew - sauce gombo - fetri dessi
+recipe: okra stew - okro stew - sauce gombo - fetri dessi
 
 ingredients
 

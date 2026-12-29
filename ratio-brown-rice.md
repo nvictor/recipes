@@ -1,9 +1,11 @@
-# ratio: brown rice
+ratio: brown rice
 
-1 part brown rice  
-2 (or 1¾ depending on preference) parts water
+proportions:
+- brown rice - 1 part
+- water - 2 parts | 1¾ parts
 
-30 mins
+preparation:
+- wash and soak the rice
 
-*soaking and washing needed
-
+cooking:
+- time - 30 min

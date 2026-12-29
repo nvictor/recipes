@@ -1,4 +1,4 @@
-toffee - condensed milk candy
+recipe: toffee - condensed milk candy
 
 ingredients
 

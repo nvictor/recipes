@@ -1,4 +1,4 @@
-air fried wings - dry rub + butter glaze
+recipe: air fried wings - dry rub + butter glaze
 
 ingredients
 

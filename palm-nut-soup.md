@@ -1,4 +1,4 @@
-palm nut soup - sauce graine - banga soup - deku dessi
+recipe: palm nut soup - sauce graine - banga soup - deku dessi
 
 ingredients
 

@@ -1,4 +1,4 @@
-hamburger buns
+recipe: hamburger buns
 
 ingredients
 

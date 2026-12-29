@@ -1,4 +1,4 @@
-dry shito - takiin fifio - piment noir
+recipe: dry shito - takiin fifio - piment noir
 
 ingredients
 

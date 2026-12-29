@@ -1,4 +1,4 @@
-cassoulet - kidney beans and meat stew
+recipe: cassoulet - kidney beans and meat stew
 
 ingredients
 

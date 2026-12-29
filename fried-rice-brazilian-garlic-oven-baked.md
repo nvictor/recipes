@@ -1,4 +1,4 @@
-oven-baked brazilian garlic fried rice
+recipe: oven-baked brazilian garlic fried rice
 
 ingredients
 

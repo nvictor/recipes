@@ -1,4 +1,4 @@
-pizza dough - basic
+recipe: pizza dough - basic
 
 ingredients
 

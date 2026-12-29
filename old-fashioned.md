@@ -1,4 +1,4 @@
-cocktail - old fashioned
+recipe: cocktail - old fashioned
 
 ingredients
 

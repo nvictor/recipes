@@ -1,4 +1,4 @@
-air fried wings - sauced
+recipe: air fried wings - sauced
 
 ingredients
 

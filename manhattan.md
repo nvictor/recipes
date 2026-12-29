@@ -1,4 +1,4 @@
-cocktail - manhattan
+recipe: cocktail - manhattan
 
 ingredients
 

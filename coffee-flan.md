@@ -1,4 +1,4 @@
-coffee flan
+recipe: coffee flan
 
 ingredients
 

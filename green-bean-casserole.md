@@ -1,4 +1,4 @@
-green bean casserole
+recipe: green bean casserole
 
 ingredients
 

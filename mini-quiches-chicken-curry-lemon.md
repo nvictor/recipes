@@ -1,4 +1,4 @@
-chicken curry lemon mini quiches - mini-quiches poulet curry citron
+recipe: chicken curry lemon mini quiches - mini-quiches poulet curry citron
 
 ingredients
 

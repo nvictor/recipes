@@ -1,4 +1,4 @@
-black eyed peas fritters - akara koose
+recipe: black eyed peas fritters - akara koose
 
 ingredients
 

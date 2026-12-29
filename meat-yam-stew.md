@@ -1,4 +1,4 @@
-meat yam stew - ragoût d'ignames
+recipe: meat yam stew - ragoût d'ignames
 
 ingredients
 

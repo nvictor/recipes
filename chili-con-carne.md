@@ -1,4 +1,4 @@
-chili con carne
+recipe: chili con carne
 
 ingredients
 

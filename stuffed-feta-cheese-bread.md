@@ -1,4 +1,4 @@
-stuffed feta cheese bread
+recipe: stuffed feta cheese bread
 
 ingredients
 

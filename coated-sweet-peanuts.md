@@ -1,4 +1,4 @@
-coated peanuts - sweet peanuts
+recipe: coated peanuts - sweet peanuts
 
 ingredients
 

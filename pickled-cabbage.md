@@ -1,4 +1,4 @@
-pickled cabbage
+recipe: pickled cabbage
 
 ingredients
 

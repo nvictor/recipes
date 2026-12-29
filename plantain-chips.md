@@ -1,4 +1,4 @@
-ripe plantain chips - plantains frits
+recipe: ripe plantain chips - plantains frits
 
 ingredients
 

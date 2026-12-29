@@ -1,4 +1,4 @@
-air fried sausages
+recipe: air fried sausages
 
 ingredients
 

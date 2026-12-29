@@ -1,4 +1,4 @@
-broth: beef
+recipe: broth: beef
 
 ingredients
 

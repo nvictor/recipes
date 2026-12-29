@@ -1,4 +1,4 @@
-oven baked barbecue ribs
+recipe: oven baked barbecue ribs
 
 ingredients
 

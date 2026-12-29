@@ -1,4 +1,4 @@
-rice cake - ablo - abolo (tbd)
+recipe: rice cake - ablo - abolo (tbd)
 
 ingredients
 

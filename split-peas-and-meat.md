@@ -1,4 +1,4 @@
-split peas and meat
+recipe: split peas and meat
 
 ingredients
 

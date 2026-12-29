@@ -1,7 +1,8 @@
-# ratio: quinoa
+ratio: quinoa
 
-1 part pasta  
-2 parts water
+proportions:
+- quinoa - 1 part
+- water - 2 parts
 
-10 mins
-
+cooking:
+- time - 10 min

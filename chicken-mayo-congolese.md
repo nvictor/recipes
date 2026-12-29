@@ -1,4 +1,4 @@
-congolese chicken mayo - poulet mayo
+recipe: congolese chicken mayo - poulet mayo
 
 ingredients
 

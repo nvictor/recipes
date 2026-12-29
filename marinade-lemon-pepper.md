@@ -1,4 +1,4 @@
-marinade: lemon pepper
+recipe: marinade: lemon pepper
 
 ingredients
 

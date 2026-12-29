@@ -1,4 +1,4 @@
-meat light soup
+recipe: meat light soup
 
 ingredients
 

@@ -1,4 +1,4 @@
-potato soup pie
+recipe: potato soup pie
 
 ingredients
 

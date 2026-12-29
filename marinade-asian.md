@@ -1,4 +1,4 @@
-marinade: asian
+recipe: marinade: asian
 
 ingredients
 

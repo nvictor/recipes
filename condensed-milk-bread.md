@@ -1,4 +1,4 @@
-condensed milk bread
+recipe: condensed milk bread
 
 ingredients
 

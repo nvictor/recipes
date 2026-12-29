@@ -1,4 +1,4 @@
-banh mi - vietnamese baguettes
+recipe: banh mi - vietnamese baguettes
 
 ingredients
 

@@ -1,4 +1,4 @@
-salted cookies
+recipe: salted cookies
 
 ingredients
 

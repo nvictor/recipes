@@ -1,4 +1,4 @@
-sprite syrup recipe
+recipe: sprite syrup recipe
 
 ingredients
 

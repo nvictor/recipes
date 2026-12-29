@@ -1,4 +1,4 @@
-cocktail - gin martini
+recipe: cocktail - gin martini
 
 ingredients
 

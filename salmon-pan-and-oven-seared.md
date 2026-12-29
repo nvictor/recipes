@@ -1,4 +1,4 @@
-pan & oven seared salmon
+recipe: pan & oven seared salmon
 
 ingredients
 

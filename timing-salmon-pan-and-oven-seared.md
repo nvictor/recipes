@@ -1,11 +1,13 @@
-# timing: pan & oven seared salmon
+timing: pan & oven seared salmon
 
-** pat dry salmon **
+preparation:
+- pat the salmon dry
 
-medium high heat:  
-skin side: 5 min  
-up side: 2 min
+pan:
+- heat - medium-high
+- skin side - 5 min
+- other side - 2 min
 
-oven:  
-180°C / 350°F / 10 min
-
+oven:
+- temperature - 180°C | 350°F
+- time - 10 min

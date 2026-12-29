@@ -1,4 +1,4 @@
-beignets
+recipe: beignets
 
 ingredients
 

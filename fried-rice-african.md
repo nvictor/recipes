@@ -1,4 +1,4 @@
-african fried rice
+recipe: african fried rice
 
 ingredients
 

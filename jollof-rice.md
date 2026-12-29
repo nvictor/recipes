@@ -1,4 +1,4 @@
-jollof rice - riz au gras
+recipe: jollof rice - riz au gras
 
 ingredients
 

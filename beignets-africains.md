@@ -1,4 +1,4 @@
-beignets africains - botokoin - puff puff
+recipe: beignets africains - botokoin - puff puff
 
 ingredients
 

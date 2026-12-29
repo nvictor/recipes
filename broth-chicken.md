@@ -1,4 +1,4 @@
-broth: chicken
+recipe: broth: chicken
 
 ingredients
 

@@ -1,4 +1,4 @@
-nougat - lougat - peanut brittle
+recipe: nougat - lougat - peanut brittle
 
 ingredients
 

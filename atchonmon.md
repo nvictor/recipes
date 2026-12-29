@@ -1,4 +1,4 @@
-atchonmon - petit cailloux - fried dough
+recipe: atchonmon - petit cailloux - fried dough
 
 ingredients
 

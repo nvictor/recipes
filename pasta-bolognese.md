@@ -1,4 +1,4 @@
-pasta bolognese
+recipe: pasta bolognese
 
 ingredients
 

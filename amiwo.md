@@ -1,4 +1,4 @@
-cooked dough - amiwo - djenkoumé
+recipe: cooked dough - amiwo - djenkoumé
 
 ingredients
 

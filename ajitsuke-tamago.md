@@ -1,4 +1,4 @@
-ajitsuke tamago - ajitama
+recipe: ajitsuke tamago - ajitama
 
 ingredients
 

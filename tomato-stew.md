@@ -1,4 +1,4 @@
-tomato stew
+recipe: tomato stew
 
 ingredients
 

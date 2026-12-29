@@ -1,4 +1,4 @@
-pan-seared steak
+recipe: pan-seared steak
 
 ingredients
 

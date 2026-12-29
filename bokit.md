@@ -1,4 +1,4 @@
-fried sandwich dough - bokit
+recipe: fried sandwich dough - bokit
 
 ingredients
 

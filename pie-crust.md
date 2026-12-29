@@ -1,4 +1,4 @@
-pie crust - quiche crust - pâte brisée
+recipe: pie crust - quiche crust - pâte brisée
 
 ingredients
 

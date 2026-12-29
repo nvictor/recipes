@@ -1,4 +1,4 @@
-yogurt donuts - beignets au yaourt
+recipe: yogurt donuts - beignets au yaourt
 
 ingredients
 

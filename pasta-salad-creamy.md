@@ -1,4 +1,4 @@
-salad: creamy pasta
+recipe: salad: creamy pasta
 
 ingredients
 

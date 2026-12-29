@@ -1,7 +1,12 @@
-# ratio: pasta
+ratio: pasta
 
-1 part pasta (16 oz - 1 lb - 2 cup)  
-8 part water (4 quart - 16 cup)
+proportions:
+- pasta - 1 part
+- water - 8 parts
 
-8 min
+measurements:
+- pasta - 16 oz, 1 lb, 2 cups
+- water - 4 quarts, 16 cups
 
+cooking:
+- time - 8 min

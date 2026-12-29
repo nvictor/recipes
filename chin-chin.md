@@ -1,4 +1,4 @@
-chin-chin - atchonmon - petit cailloux (au chocolat)
+recipe: chin-chin - atchonmon - petit cailloux (au chocolat)
 
 ingredients
 

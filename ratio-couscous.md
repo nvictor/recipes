@@ -1,7 +1,8 @@
-# ratio: couscous
+ratio: couscous
 
-1 part couscous  
-1 part hot water
+proportions:
+- couscous - 1 part
+- hot water - 1 part
 
-5 mins
-
+cooking:
+- time - 5 min

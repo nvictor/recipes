@@ -1,4 +1,4 @@
-oven baked chicken wings
+recipe: oven baked chicken wings
 
 ingredients
 

@@ -1,4 +1,4 @@
-dressing: classic vinaigrette
+recipe: dressing: classic vinaigrette
 
 ingredients
 

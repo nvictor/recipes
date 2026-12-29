@@ -1,4 +1,4 @@
-syrup: mango & pineapple
+recipe: syrup: mango & pineapple
 
 ingredients
 

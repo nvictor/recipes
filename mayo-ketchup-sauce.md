@@ -1,4 +1,4 @@
-cocktail - mayo-ketchup sauce
+recipe: cocktail - mayo-ketchup sauce
 
 ingredients
 

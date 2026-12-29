@@ -1,7 +1,8 @@
-# ratio: pasta
+ratio: pasta
 
-1 part pasta  
-2+ parts water
+proportions:
+- pasta - 1 part
+- water - 2+ parts
 
-10 - 12 mins
-
+cooking:
+- time - 10–12 min

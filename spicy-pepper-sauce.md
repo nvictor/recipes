@@ -1,4 +1,4 @@
-spicy pepper sauce
+recipe: spicy pepper sauce
 
 ingredients
 

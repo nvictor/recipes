@@ -1,8 +1,11 @@
-# timing: fried yam
+timing: fried yam
 
-medium high heat
+heat:
+- medium-high
 
-16 min / 325°F (165°C)
+frying:
+- temperature - 165°C | 325°F
+- time - 16 min
 
-** use onions to gauge heat **
-
+tips:
+- use onions to gauge heat

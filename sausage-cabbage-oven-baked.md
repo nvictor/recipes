@@ -1,4 +1,4 @@
-oven baked sausage cabbage
+recipe: oven baked sausage cabbage
 
 ingredients
 

@@ -1,4 +1,4 @@
-bambara nuts - aziingokoui - voandzou
+recipe: bambara nuts - aziingokoui - voandzou
 
 ingredients
 

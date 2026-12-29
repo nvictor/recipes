@@ -1,4 +1,4 @@
-pancake
+recipe: pancake
 
 ingredients
 

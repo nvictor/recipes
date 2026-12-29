@@ -1,9 +1,11 @@
-# ratio: black beans
+ratio: black beans
 
-1 part black beans  
-3 parts water
+proportions:
+- black beans - 1 part
+- water - 3 parts
 
-1h 15mins
+preparation:
+- wash and soak the beans
 
-*soaking and washing needed
-
+cooking:
+- time - 1 hr 15 min

@@ -1,4 +1,4 @@
-corned beef patties
+recipe: corned beef patties
 
 ingredients
 

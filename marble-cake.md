@@ -1,2 +1,2 @@
-# marble cake
+recipe: marble cake
 

@@ -1,4 +1,4 @@
-salad: macédoine - potato salad
+recipe: salad: macédoine - potato salad
 
 ingredients
 

@@ -1,4 +1,4 @@
-oven baked salmon
+recipe: oven baked salmon
 
 ingredients
 

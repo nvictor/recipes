@@ -1,4 +1,4 @@
-okra express
+recipe: okra express
 
 ingredients
 

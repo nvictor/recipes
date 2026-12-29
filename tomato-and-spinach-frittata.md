@@ -1,4 +1,4 @@
-tomato and spinach frittata
+recipe: tomato and spinach frittata
 
 ingredients
 

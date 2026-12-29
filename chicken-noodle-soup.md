@@ -1,4 +1,4 @@
-chicken noodle soup
+recipe: chicken noodle soup
 
 ingredients
 

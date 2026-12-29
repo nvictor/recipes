@@ -1,4 +1,4 @@
-crepes
+recipe: crepes
 
 ingredients
 

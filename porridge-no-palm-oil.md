@@ -1,4 +1,4 @@
-porridge (no palm oil)
+recipe: porridge (no palm oil)
 
 ingredients
 

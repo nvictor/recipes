@@ -1,8 +1,11 @@
-# ratio: black eyed peas
+ratio: black eyed peas
 
-1 part black eyed peas  
-4 parts water  
-40 min
+proportions:
+- black-eyed peas - 1 part
+- water - 4 parts
 
-*washing needed
+preparation:
+- wash the peas
 
+cooking:
+- time - 40 min

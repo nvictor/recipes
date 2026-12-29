@@ -1,4 +1,4 @@
-broth: seafood
+recipe: broth: seafood
 
 ingredients
 

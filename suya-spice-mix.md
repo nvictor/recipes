@@ -1,4 +1,4 @@
-suya spice mix - west african khebab spice mix
+recipe: suya spice mix - west african khebab spice mix
 
 ingredients
 

@@ -1,4 +1,4 @@
-pastel - fried pastry - empanada
+recipe: pastel - fried pastry - empanada
 
 ingredients
 

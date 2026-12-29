@@ -1,4 +1,4 @@
-fish soup - soupe de poisson - lanmoumou dessi
+recipe: fish soup - soupe de poisson - lanmoumou dessi
 
 ingredients
 

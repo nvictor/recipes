@@ -1,4 +1,4 @@
-dressing: classic italian
+recipe: dressing: classic italian
 
 ingredients
 

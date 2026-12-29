@@ -1,4 +1,4 @@
-chex mix
+recipe: chex mix
 
 ingredients
 

@@ -1,4 +1,4 @@
-creamy cajun shrimp and sausage alfredo
+recipe: creamy cajun shrimp and sausage alfredo
 
 ingredients
 

@@ -1,4 +1,4 @@
-marinade: fish
+recipe: marinade: fish
 
 ingredients
 

@@ -1,4 +1,4 @@
-ground meat samoussa
+recipe: ground meat samoussa
 
 ingredients
 

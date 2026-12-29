@@ -1,4 +1,4 @@
-chocolate ice cream
+recipe: chocolate ice cream
 
 ingredients
 

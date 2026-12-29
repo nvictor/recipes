@@ -1,4 +1,4 @@
-roasted sweet potatoes
+recipe: roasted sweet potatoes
 
 ingredients
 

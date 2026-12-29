@@ -1,4 +1,4 @@
-oven baked jerk chicken
+recipe: oven baked jerk chicken
 
 ingredients
 

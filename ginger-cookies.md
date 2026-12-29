@@ -1,4 +1,4 @@
-ginger cookies
+recipe: ginger cookies
 
 ingredients
 

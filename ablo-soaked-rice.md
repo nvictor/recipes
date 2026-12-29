@@ -1,4 +1,4 @@
-steamed rice cake - ablo
+recipe: steamed rice cake - ablo
 
 ingredients
 

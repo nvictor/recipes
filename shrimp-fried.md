@@ -1,4 +1,4 @@
-fried shrimp
+recipe: fried shrimp
 
 ingredients
 

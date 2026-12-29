@@ -1,4 +1,4 @@
-garlic cheese bread
+recipe: garlic cheese bread
 
 ingredients
 

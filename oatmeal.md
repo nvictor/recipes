@@ -1,4 +1,4 @@
-oatmeal
+recipe: oatmeal
 
 ingredients
 

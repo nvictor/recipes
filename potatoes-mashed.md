@@ -1,4 +1,4 @@
-mashed potatoes
+recipe: mashed potatoes
 
 ingredients
 

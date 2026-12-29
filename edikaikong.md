@@ -1,4 +1,4 @@
-vegetable leaves stew - edikaikong (ugu + water leaves) stew
+recipe: vegetable leaves stew - edikaikong (ugu + water leaves) stew
 
 ingredients
 

@@ -1,4 +1,4 @@
-air fried salmon
+recipe: air fried salmon
 
 ingredients
 

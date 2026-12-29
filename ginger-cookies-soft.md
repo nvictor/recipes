@@ -1,4 +1,4 @@
-soft ginger snack - soft ginger cookie
+recipe: soft ginger snack - soft ginger cookie
 
 ingredients
 

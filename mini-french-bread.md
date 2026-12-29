@@ -1,4 +1,4 @@
-mini french bread
+recipe: mini french bread
 
 ingredients
 

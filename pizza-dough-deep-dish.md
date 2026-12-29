@@ -1,4 +1,4 @@
-pizza dough - deep dish
+recipe: pizza dough - deep dish
 
 ingredients
 

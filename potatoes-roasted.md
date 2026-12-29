@@ -1,4 +1,4 @@
-roasted potatoes
+recipe: roasted potatoes
 
 ingredients
 

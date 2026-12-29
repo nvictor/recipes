@@ -1,4 +1,4 @@
-pound cake
+recipe: pound cake
 
 ingredients
 

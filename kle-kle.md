@@ -1,4 +1,4 @@
-kle-kle - fried dough - galette de farine de maïs
+recipe: kle-kle - fried dough - galette de farine de maïs
 
 ingredients
 

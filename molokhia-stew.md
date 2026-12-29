@@ -1,4 +1,4 @@
-molokhia stew - jute leaves stew - crin-crin - ewedu - sauce de corette potagère - ademe dessi
+recipe: molokhia stew - jute leaves stew - crin-crin - ewedu - sauce de corette potagère - ademe dessi
 
 ingredients
 

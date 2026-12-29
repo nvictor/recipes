@@ -1,4 +1,4 @@
-smoked fish - poisson fumé
+recipe: smoked fish - poisson fumé
 
 ingredients
 

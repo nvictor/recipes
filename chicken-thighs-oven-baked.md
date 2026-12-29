@@ -1,4 +1,4 @@
-oven baked chicken thighs
+recipe: oven baked chicken thighs
 
 ingredients
 

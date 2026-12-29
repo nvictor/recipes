@@ -1,4 +1,4 @@
-meat broth - pressure cooked
+recipe: meat broth - pressure cooked
 
 ingredients
 

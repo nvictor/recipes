@@ -1,4 +1,4 @@
-chicken yassa - poulet yassa
+recipe: chicken yassa - poulet yassa
 
 ingredients
 

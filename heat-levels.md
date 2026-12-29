@@ -1,32 +1,31 @@
-# heat levels
+guide: heat levels
 
-Low:  
-Dial: 1/10 to 2/10  
-Temp: 140°F to 200°F (60°C to 95°C)  
-Uses: Simmering, melting, keeping food warm, warming sauces
+low:
+- dial - 1/10–2/10
+- temperature - 60–95°C | 140–200°F
+- uses - simmering, melting, keeping food warm, warming sauces
 
-Medium-Low:  
-Dial: Around 3/10  
-Temp: 200°F to 300°F (95°C to 150°C)  
-Uses: Gentle simmering, softening onions, slow cooking
+medium-low:
+- dial - around 3/10
+- temperature - 95–150°C | 200–300°F
+- uses - gentle simmering, softening onions, slow cooking
 
-Medium:  
-Dial: 4/10 to 5/10  
-Temp: 300°F to 375°F (150°C to 190°C)  
-Uses: Sautéing, browning, cooking eggs, pancakes
+medium:
+- dial - 4/10–5/10
+- temperature - 150–190°C | 300–375°F
+- uses - sautéing, browning, cooking eggs, pancakes
 
-Medium-High:  
-Dial: 6/10 to 7/10  
-Temp: 375°F to 450°F (190°C to 230°C)  
-Uses: Stir-frying, searing meat, reducing sauces quickly
+medium-high:
+- dial - 6/10–7/10
+- temperature - 190–230°C | 375–450°F
+- uses - stir-frying, searing meat, reducing sauces quickly
 
-High:  
-Dial: 8/10 to 9/10  
-Temp: 450°F to 500°F (230°C to 260°C)  
-Uses: Boiling, deep-frying, quick browning, grilling
+high:
+- dial - 8/10–9/10
+- temperature - 230–260°C | 450–500°F
+- uses - boiling, deep-frying, quick browning, grilling
 
-Max (High+):  
-Dial: 10/10  
-Temp: 500°F+ (260°C+)  
-Uses: Almost never? (Open fire: Wok cooking, broiling, charring vegetables or meat)
-
+max (high+):
+- dial - 10/10
+- temperature - 260°C+ | 500°F+
+- uses - almost never? (open fire: wok cooking, broiling, charring vegetables or meat)

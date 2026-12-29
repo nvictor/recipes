@@ -1,4 +1,4 @@
-seared chicken
+recipe: seared chicken
 
 ingredients
 

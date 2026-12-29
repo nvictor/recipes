@@ -1,4 +1,4 @@
-spicy ground peanuts - zowey - adaakwa
+recipe: spicy ground peanuts - zowey - adaakwa
 
 ingredients
 

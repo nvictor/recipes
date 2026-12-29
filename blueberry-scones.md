@@ -1,4 +1,4 @@
-blueberry scones
+recipe: blueberry scones
 
 ingredients
 

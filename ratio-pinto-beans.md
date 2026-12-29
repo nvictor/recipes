@@ -1,9 +1,11 @@
-# ratio: pinto beans
+ratio: pinto beans
 
-1 part pinto beans  
-3 parts water
+proportions:
+- pinto beans - 1 part
+- water - 3 parts
 
-1h 15mins
+preparation:
+- wash and soak the beans
 
-*soaking and washing needed
-
+cooking:
+- time - 1 hr 15 min

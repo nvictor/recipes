@@ -1,4 +1,4 @@
-chicken biryani
+recipe: chicken biryani
 
 ingredients
 

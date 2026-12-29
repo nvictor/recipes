@@ -1,4 +1,4 @@
-dressing: caesar
+recipe: dressing: caesar
 
 ingredients
 

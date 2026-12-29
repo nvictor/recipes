@@ -1,4 +1,4 @@
-pepper soup
+recipe: pepper soup
 
 ingredients
 

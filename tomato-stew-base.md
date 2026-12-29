@@ -1,4 +1,4 @@
-tomato stew base
+recipe: tomato stew base
 
 ingredients
 

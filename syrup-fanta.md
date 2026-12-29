@@ -1,4 +1,4 @@
-fanta syrup recipe
+recipe: fanta syrup recipe
 
 ingredients
 

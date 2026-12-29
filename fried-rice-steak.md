@@ -1,4 +1,4 @@
-steak fried rice
+recipe: steak fried rice
 
 ingredients
 

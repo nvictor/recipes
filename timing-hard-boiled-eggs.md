@@ -1,6 +1,7 @@
-# timing: hard boiled eggs
+timing: hard boiled eggs
 
-7½ min after bringing to boil
+preparation:
+- water level - 1 inch above the eggs
 
-water an inch above eggs
-
+boiling:
+- time - 7½ min after bringing to a boil

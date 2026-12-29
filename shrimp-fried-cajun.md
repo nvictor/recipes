@@ -1,4 +1,4 @@
-fried shrimp (cajun version)
+recipe: fried shrimp (cajun version)
 
 ingredients
 

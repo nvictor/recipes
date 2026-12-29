@@ -1,4 +1,4 @@
-cola syrup recipe
+recipe: cola syrup recipe
 
 ingredients
 

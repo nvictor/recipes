@@ -1,4 +1,4 @@
-madeleines
+recipe: madeleines
 
 ingredients
 

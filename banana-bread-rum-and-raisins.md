@@ -1,4 +1,4 @@
-rum and raisins banana bread
+recipe: rum and raisins banana bread
 
 ingredients
 

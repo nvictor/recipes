@@ -1,9 +1,11 @@
-# ratio: white rice
+ratio: white rice
 
-1 part white rice  
-1 (or 1½ depending on preference) part water
+proportions:
+- white rice - 1 part
+- water - 1 part | 1½ parts
 
-30 mins
+cooking:
+- time - 30 min
 
-or use a rice cooker
-
+alternative:
+- use a rice cooker

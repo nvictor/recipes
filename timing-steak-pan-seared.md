@@ -1,10 +1,14 @@
-# timing: pan seared steak
+timing: pan seared steak
 
-medium rare  
-1 min per side for ½ inch thickness  
-take off at 130°F (54°C) -- it will cook to 135°F (57°C)
+cut:
+- thickness - ½ inch
 
-well done  
-2 min per side for  ½ inch thickness  
-take off at 155°F (68°C) -- it will cook to 160°F (71°C)
+medium rare:
+- time - 1 min per side
+- remove from heat - 54°C | 130°F
+- final temperature - 57°C | 135°F
 
+well done:
+- time - 2 min per side
+- remove from heat - 68°C | 155°F
+- final temperature - 71°C | 160°F

@@ -1,4 +1,4 @@
-kelewele - spiced plantains
+recipe: kelewele - spiced plantains
 
 ingredients
 

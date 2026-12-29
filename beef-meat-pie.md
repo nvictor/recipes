@@ -1,4 +1,4 @@
-beef meat pie
+recipe: beef meat pie
 
 ingredients
 

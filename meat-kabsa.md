@@ -1,4 +1,4 @@
-meat kabsa - arabian rice
+recipe: meat kabsa - arabian rice
 
 ingredients
 

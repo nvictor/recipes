@@ -1,4 +1,4 @@
-marinated steak (for fried rice)
+recipe: marinated steak (for fried rice)
 
 ingredients
 

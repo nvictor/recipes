@@ -1,4 +1,4 @@
-seafood boil
+recipe: seafood boil
 
 ingredients
 

@@ -1,4 +1,4 @@
-marinade: jerk
+recipe: marinade: jerk
 
 ingredients
 

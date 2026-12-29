@@ -1,4 +1,4 @@
-sausage and bell peppers gravy
+recipe: sausage and bell peppers gravy
 
 ingredients
 

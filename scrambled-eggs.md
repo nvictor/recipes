@@ -1,4 +1,4 @@
-scrambled eggs
+recipe: scrambled eggs
 
 ingredients
 

@@ -1,4 +1,4 @@
-beef soup
+recipe: beef soup
 
 ingredients
 

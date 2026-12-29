@@ -1,4 +1,4 @@
-butter glaze
+recipe: butter glaze
 
 ingredients
 

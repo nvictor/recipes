@@ -1,4 +1,4 @@
-# flat bread / pita
+recipe: flat bread / pita
 
 makes 7 pitas
 

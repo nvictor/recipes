@@ -1,4 +1,4 @@
-air fried pot stickers
+recipe: air fried pot stickers
 
 ingredients
 

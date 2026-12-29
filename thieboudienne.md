@@ -1,4 +1,4 @@
-thieboudienne - senegalese rice (ceebu) and fish (jun)
+recipe: thieboudienne - senegalese rice (ceebu) and fish (jun)
 
 ingredients
 

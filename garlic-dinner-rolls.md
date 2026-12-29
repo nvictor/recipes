@@ -1,4 +1,4 @@
-garlic dinner rolls
+recipe: garlic dinner rolls
 
 ingredients
 

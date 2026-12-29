@@ -1,4 +1,4 @@
-fried cornstick - kokoro
+recipe: fried cornstick - kokoro
 
 ingredients
 

@@ -1,4 +1,4 @@
-oven baked tilapia
+recipe: oven baked tilapia
 
 ingredients
 
